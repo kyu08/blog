@@ -17,9 +17,20 @@ color: ""
 cover: "cover.png"
 ---
 
-## OSS
+<!-- TODO: 導入文を書く。 -->
 
+## OSS
 ### PR
+2026/12/26時点の数字は以下の通り。
+
+| | 2025年 | 2026年 |
+| --- | --- | --- |
+| 作成したPR | 55件 | [175件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Aclosed+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31+)[^1] |
+| マージされたPR | 49件 | 156件 |
+
+<!-- TODO: 作成175件中146件、マージ156件中130件がflexphere/fude.nvimとflexphere/gaze宛て。分けて書くか決める。除くと作成29件、マージ26件。 -->
+
+<!-- TODO: 以下の見出しにPR一覧を載せるか決める。載せない見出しは消す。 -->
 
 #### 機能追加
 
@@ -34,24 +45,74 @@ cover: "cover.png"
 #### 自作ツールのbrew release関連
 
 ### 寄付
+<!-- TODO: OSSへの寄付を書く。（Neovimとratatuiへの寄付を続けているか、金額や寄付先に変化はあったか） -->
 
 ### 振り返り
+<!-- TODO: 今年のOSS活動の感想を書く。 -->
+
+<!-- TODO: lazygitがPRを原則受け付けなくなったこと（4月）をどう受け止めたか書く。書きかけの記事がlazygit-pr-contributions-discouragedブランチにある。 -->
 
 ## 個人開発
-
 ### fzf-make
 
+https://github.com/kyu08/fzf-make
+
 #### スター数
+2026/12/26時点で312スターを獲得している。去年の記事を書いた時点（2025/12/23）では245スターだったので、1年で67増えた。
 
 #### 今年の変更点
+| | 2025年 | 2026年 |
+| --- | --- | --- |
+| 筆者がマージしたPR | 74件 | [42件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+author%3Akyu08+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged+) |
+| リリース | 12バージョン | 10バージョン（v0.67.0〜v0.76.0） |
+| commit | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
+| 貢献者（bot含む） | 5人 | 5人 |
+
+今年はnpmに対応した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。
+
+<!-- TODO: npm対応のほかに紹介したい機能追加と、今年の感想を書く。 -->
 
 ### sunaba
+<!-- TODO: 今年のsunabaについて書く。書くことがなければ見出しごと消す。 -->
 
 ## ブログ
-
 ### 書いた記事
+今年は10本の記事を書いた。（去年は14本）
+
+- [『CQRS Documents by Greg Young』を読んだ](https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/)
+    - ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近いドキュメントを読んだ。
+- [『解像度を上げる』を読んだ](https://blog.kyu08.com/posts/kaizodo-wo-ageru/)
+    - 解像度を「深さ」「広さ」「構造」「時間」の4つの視点で整理する本。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても参考になった。
+- [開発環境現状確認 2026](https://blog.kyu08.com/posts/development-environment-2026/)
+    - 年始に流行っていた開発環境紹介に乗っかって、Neovimやtmuxなど普段使っているツールをまとめた。
+- [Go Conference mini in Sendai 2026に参加した](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)
+    - 2月に仙台まで行ってきた。ソロ参加だったが、セッションの合間や懇親会でたくさんの人と話せて楽しかった。
+- [『ネットワークはなぜつながるのか』を読んだ](https://blog.kyu08.com/posts/how-networks-work/)
+    - ブラウザにURLを入力してからページが表示されるまでを順に追う本。CとGoで簡単なHTTP Clientも書いてみた。
+- [『プログラミング言語C 第2版』を読んだ](https://blog.kyu08.com/posts/k_and_r/)
+    - OSTEP（Operating Systems: Three Easy Pieces）に取り組む準備として、いわゆるK&Rを読んだ。
+- [lazygitでworktreeを削除すると何が起こるのか](https://blog.kyu08.com/posts/git-worktree-remove/)
+    - lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。
+- [Lazygit v0.63.0でサイドパネルの配置が変更できるようになった](https://blog.kyu08.com/posts/lazygit-configurable-side-panels/)
+    - 新機能の紹介と、自分の設定例。
+- [『エンジニアのための時間管理術』を読んだ](https://blog.kyu08.com/posts/time-management-for-system-administrators/)
+    - タスクごとに完了予定時刻を決めるやり方が一番の発見だった。nvim-orgmodeでの運用方法も書いた。
+- [KubeCon + CloudNativeCon Japan 2026に参加した](https://blog.kyu08.com/posts/kubecon-2026/)
+    - 開催に気付いたのが2日目の夜だったので最終日だけ参加した。翻訳のセッションに影響されて、Kubernetesのドキュメントに早速PRを送ってみた。
+
+本数は去年より減ったが、読書ログ、勉強会の参加記、ツールの話と、ジャンルは割とばらけた。
+
+<!-- TODO: Go Conference 2026の記事（PR 368）を年内に公開するなら、本数を11本に直して紹介を1行足す。 -->
 
 ### ブログの変更
+今年はブログに以下の変更を加えた。
+
+- [スライドの埋め込みに対応した](https://github.com/kyu08/blog/pull/307)（Google Slides、Speaker Deck、Docswell）
+- [トップページの記事一覧を年ごとに区切った](https://github.com/kyu08/blog/pull/304)
+- [画像にキャプションを表示できるようにした](https://github.com/kyu08/blog/pull/333)
+- [タグ一覧ページを追加した](https://github.com/kyu08/blog/pull/336)
+
+<!-- TODO: 以下の4つは2025年の変更点の見出し。今年の内容に差し替えるか消す。 -->
 
 ### OGPの自動生成
 
@@ -62,23 +123,113 @@ cover: "cover.png"
 ### ブログカードの表示
 
 ## 読書など
+- [CQRS Documents by Greg Young](https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf)
+- [解像度を上げる](https://eijipress.co.jp/products/2318)
+- [ネットワークはなぜつながるのか](https://bookplus.nikkei.com/atcl/catalog/07/P83110/)
+- [プログラミング言語C 第2版](https://www.kyoritsu-pub.co.jp/book/b10011596.html)
+- [エンジニアのための時間管理術](https://www.oreilly.co.jp/books/9784873113074/)
+
+<!-- TODO: 記事にしていない読書があれば足す。特によかった本と感想も書く。 -->
+
+<!-- TODO: 買ってよかったものがあれば書く。見出しを足すかどうかも決める。 -->
 
 ## 勉強会
+- Go Conference mini in Sendai 2026
+- KubeCon + CloudNativeCon Japan 2026
+- Go Conference 2026
+
+に参加した。
+
+https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/
+
+https://blog.kyu08.com/posts/kubecon-2026/
+
+<!-- TODO: Go Conference 2026の記事（PR 368）を公開したらリンクを足す。勉強会全体の感想も書く。 -->
 
 ## 生活
-
 ### ジム
+<!-- TODO: ジムや運動の変化を書く。（去年は8月に通い始め、4ヶ月で筋肉が4kg増えた） -->
 
 ### 睡眠
+<!-- TODO: 睡眠の変化を書く。（去年は就寝時間が0時半くらいになった） -->
 
 ### 食事
+<!-- TODO: 食事の変化を書く。書くことがなければ見出しごと消す。 -->
 
 ### 舌下治療
+<!-- TODO: 舌下治療と今年の花粉シーズンの様子を書く。（去年は「来年はもっと楽になることを期待」と書いた） -->
 
 ### サッカー
+<!-- TODO: サッカー観戦について書く。 -->
 
 ## 仕事
+<!-- TODO: 今年の仕事で成果が出たことや印象に残っていることを書く。（去年はプロジェクトの成功とMVP受賞を書いた） -->
+
+<!-- TODO: 役割、チーム、触っている技術の変化を書く。（去年はGo、Google Cloud、Spanner） -->
+
+<!-- TODO: 公開しないほうがよい内容が入っていないか確認する。このリポジトリは公開なので、該当する内容はコメントにも書かない。 -->
+
+<!-- TODO: 去年と同じく採用の案内を載せるか決める。 -->
+
+## 2026年の抱負の答え合わせ
+[去年の振り返り記事](https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0)にはこう書いていた。
+
+> - 事業成長により貢献する
+> - GoとComputer Scienceの理解を深める
+
+抱負以外にも「来年は〜したい」と書いていたものがあるので、あわせて答え合わせをしてみる。
+
+### 事業成長により貢献する
+
+<!-- TODO: 今年の仕事で「貢献できた」と言えそうなことを書く。（公開できる範囲で。自己評価だけでもOK） -->
+
+### Goの理解を深める
+> 来年はGoの勉強会にも参加してみようと思う。
+
+これは達成。2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
+
+仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強者を見て、自分が目指す技術力の基準が上がった感覚もあった。
+
+<!-- TODO: 勉強会以外で、Goの理解が深まったと感じることを書く。（仕事で書いたもの、読んだ本やコードなど） -->
+
+### Computer Scienceの理解を深める
+> Computer Scienceに関してはネットワークと並行プログラミング周りを深掘ろうと思っている。
+
+ネットワークは[『ネットワークはなぜつながるのか』](https://blog.kyu08.com/posts/how-networks-work/)を読んで、期待以上に解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。（はず）
+
+並行プログラミングについては、今年は記事を書いていない。
+
+<!-- TODO: 並行プログラミングに取り組んだかどうかを書く。（何をやったか、または手を付けられなかったか） -->
+
+ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。
+
+<!-- TODO: OSTEPがその後どこまで進んだかを書く。 -->
+
+### fzf-makeのnpm対応
+> 来年こそはnpm対応を入れたい。
+
+これは達成。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと回収できた。ありがとうございます！🙏
+
+### まとめ
+| 去年書いたこと | 結果 |
+| --- | --- |
+| 事業成長により貢献する | <!-- TODO: 上の節の回答に合わせて結果を書く --> |
+| Goの勉強会に参加する | ✅ 2回参加した |
+| Goの理解を深める | <!-- TODO: 上の節の回答に合わせて結果を書く --> |
+| ネットワークを深掘る | ✅ 本を1冊読んで記事を書いた |
+| 並行プログラミングを深掘る | <!-- TODO: 上の節の回答に合わせて結果を書く --> |
+| fzf-makeのnpm対応 | ✅ `v0.67.0`で対応した |
 
 ## 2027年の抱負
+<!-- TODO: 2027年の抱負を書く。 -->
 
 ## おわりに
+<!-- TODO: 締めの一言を書く。 -->
+
+過去の振り返り記事はこちら。
+- [2025年を振り返る](/posts/looking-back-on-2025/)
+- [2024年を振り返る](/posts/looking-back-on-2024/)
+- [2023年を振り返る](/posts/looking-back-on-2023/)
+- [2020年をかんたんに振り返る](/posts/20201231-review-of-2020/)
+
+[^1]: Ownerが自分以外のPublic Repositoryを対象に、クローズ済みのPRを集計。
