@@ -688,5 +688,11 @@
     "description": "KubeCon + CloudNativeCon Japan 2026に参加したので感想などを記しておく。 ちなみに、カンファレンス自体は2026/7/28-2026/7/30で開催されていたが、",
     "image": "https://blog.kyu08.com/posts/kubecon-2026/cover.png",
     "fetchedAt": "2026-12-26T12:27:30.121Z"
+  },
+  "https://github.com/herdrdev/herdr": {
+    "title": "GitHub - herdrdev/herdr: the runtime your coding agents live on",
+    "description": "the runtime your coding agents live on. Contribute to herdrdev/herdr development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/accbd7c2cb0ec87c8b2110c78fa5f227144bef2412625d34e45fffceb4162223/herdrdev/herdr",
+    "fetchedAt": "2026-12-26T15:09:01.971Z"
   }
 }
