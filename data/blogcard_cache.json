@@ -676,5 +676,17 @@
     "description": "GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.",
     "image": "https://github.githubassets.com/assets/github-logo-55c5b9a1fe52.png",
     "fetchedAt": "2026-09-21T00:03:48.373Z"
+  },
+  "https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/": {
+    "title": "Go Conference mini in Sendai 2026に参加した",
+    "description": "2026/02/21(土)に仙台で行われたGo Conference mini in Sendai 2026に参加したのでその内容をまとめる。 Go Conference mini in Sendai 20262026年2月21日（土）",
+    "image": "https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/cover.png",
+    "fetchedAt": "2026-12-26T12:27:30.232Z"
+  },
+  "https://blog.kyu08.com/posts/kubecon-2026/": {
+    "title": "KubeCon + CloudNativeCon Japan 2026に参加した",
+    "description": "KubeCon + CloudNativeCon Japan 2026に参加したので感想などを記しておく。 ちなみに、カンファレンス自体は2026/7/28-2026/7/30で開催されていたが、",
+    "image": "https://blog.kyu08.com/posts/kubecon-2026/cover.png",
+    "fetchedAt": "2026-12-26T12:27:30.121Z"
   }
 }
