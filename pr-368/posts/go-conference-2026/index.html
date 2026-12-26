@@ -6,7 +6,7 @@
   
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Open Source, Open World sanposhihoさんによるKeynote。 メモ Kubernetesに5年ほど貢献している。 Sig-Scheduling Chair / Tech Lead OSSを始める方法ではなく、" />
+<meta name="description" content="2026/09/11(金)に中野セントラルパークで行われたGo Conference 2026に参加したのでその内容をまとめる。 Go Conference 2026Go Conference はプログラミング言語 ”Go" />
 <meta name="keywords" content="" />
 
   <meta name="robots" content="noodp" />
@@ -92,7 +92,7 @@ if (!doNotTrack) {
 <meta property="og:locale" content="ja" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Go Conference 2026 に参加した">
-<meta property="og:description" content="Open Source, Open World sanposhihoさんによるKeynote。 メモ Kubernetesに5年ほど貢献している。 Sig-Scheduling Chair / Tech Lead OSSを始める方法ではなく、" />
+<meta property="og:description" content="2026/09/11(金)に中野セントラルパークで行われたGo Conference 2026に参加したのでその内容をまとめる。 Go Conference 2026Go Conference はプログラミング言語 ”Go" />
 <meta property="og:url" content="https://blog.kyu08.com/pr-368/posts/go-conference-2026/" />
 <meta property="og:site_name" content="blog.kyu08.com" />
 
@@ -225,7 +225,7 @@ if (!doNotTrack) {
   </h1>
   <div class="post-meta"><time class="post-date">2026/10/15</time>
       
-    <span class="post-reading-time">11 min read (5471 words)</span></div>
+    <span class="post-reading-time">12 min read (5578 words)</span></div>
 
   
     <span class="post-tags">
@@ -288,7 +288,17 @@ if (!doNotTrack) {
   
 
   <div class="post-content"><div>
-        <!-- TODO: まえがきを書く -->
+        <p>2026/09/11(金)に中野セントラルパークで行われたGo Conference 2026に参加したのでその内容をまとめる。</p>
+<p><div class="blogcard" data-url="https://gocon.jp/2026/" data-auto-fetch="false">
+  <a href="https://gocon.jp/2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://gocon.github.io/2026/og_image_lg.jpg" alt="Go Conference 2026" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">Go Conference 2026</div><div class="blogcard-description">Go Conference はプログラミング言語 ”Go” ユーザーのためのカンファレンスです。</div><div class="blogcard-url">https://gocon.jp/2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<!-- TODO: まえがきに参加のきっかけや目的を書く（なければこのコメントを消す） -->
 <h2 id="open-source-open-world">Open Source, Open World<a href="#open-source-open-world" class="hanchor" ariaLabel="Anchor">#</a> </h2>
 <p>sanposhihoさんによるKeynote。</p>
 <p><div class="embed-container speakerdeck">
@@ -421,7 +431,7 @@ if (!doNotTrack) {
 <h3 id="感想-2">感想<a href="#感想-2" class="hanchor" ariaLabel="Anchor">#</a> </h3>
 <ul>
 <li>なかなか普段のWeb開発でGCがボトルネックになることがなく、GCによる負荷のチューニングに意識が向くことがないので、そういう意味でかなりDeepな発表だった。</li>
-<li>メモリやGCまわりはあまり詳しくないのであまり詳しい感想を書けずだが、コンパイラやComputer Scienceを深く学ぶことがこのあたりの技術的難易度の高い課題の解決の質とスピードをに繋がると思うのでコツコツ学んでいきたい。</li>
+<li>メモリやGCまわりはあまり詳しくないのであまり詳しい感想を書けずだが、コンパイラやComputer Scienceを深く学ぶことがこのあたりの技術的難易度の高い課題の解決の質とスピードに繋がると思うのでコツコツ学んでいきたい。</li>
 </ul>
 <h2 id="株式会社エウレカ-podは生きているのにgoだけが落ちるgogcとgomemlimitで追うinvisible-oom-killの謎">株式会社エウレカ: Podは生きているのにGoだけが落ちる：GOGCとGOMEMLIMITで追うInvisible OOM Killの謎<a href="#株式会社エウレカ-podは生きているのにgoだけが落ちるgogcとgomemlimitで追うinvisible-oom-killの謎" class="hanchor" ariaLabel="Anchor">#</a> </h2>
 <p><div class="embed-container speakerdeck">
@@ -456,7 +466,7 @@ if (!doNotTrack) {
 </li>
 <li>なぜOOMを防げなかったのか
 <ul>
-<li><code>GOMEMORYLIMIT</code>が未設定だった。</li>
+<li><code>GOMEMLIMIT</code>が未設定だった。</li>
 </ul>
 </li>
 <li>なぜmemory limitを超過するまでGCが走らなかったのか
@@ -491,7 +501,7 @@ if (!doNotTrack) {
 <li>Kotlin側と同じリクエストをGoに流し、落ちたログベースで挙動を比較した。</li>
 </ul>
 </li>
-<li>Golde TestとSQLの構文比較</li>
+<li>Golden TestとSQLの構文比較</li>
 <li>方針
 <ul>
 <li>「ついでの改善をやらない」</li>
@@ -512,7 +522,7 @@ if (!doNotTrack) {
 <li>(JVMには詳しくないのであまりちゃんとはわかってないが)Goはあまり気をつけずともパフォーマンスが出やすかったり、ビルドが高速なのは重要なメリットだなと改めて思った。</li>
 <li>「ついでの改善」はついついやりたくなってしまうが、スコープは増えるので気をつけるのが大事だなと思った。</li>
 </ul>
-<!-- TODO: かくまたは消す -->
+<!-- TODO: goccyさんのFFIの発表を載せるか消すか決める。載せる場合はメモの続きと感想を書く -->
 <!-- ## Go における FFI のこれまでとこれから -->
 <!-- <!-- goccyさんによる --> -->
 <!---->
@@ -578,9 +588,17 @@ if (!doNotTrack) {
 </li>
 </ul>
 <h3 id="感想-5">感想<a href="#感想-5" class="hanchor" ariaLabel="Anchor">#</a> </h3>
-<!-- TODO: かく -->
+<!-- TODO: 感想を書く
+- 印象に残ったことは？
+- 自分の業務で思い当たることや、確認したくなった設定は？
+-->
 <h2 id="まとめ">まとめ<a href="#まとめ" class="hanchor" ariaLabel="Anchor">#</a> </h2>
-<!-- TODO: かく -->
+<!-- TODO: まとめを書く
+- 全体を通してどうだった？
+- 懇親会やスポンサーブースでの出来事は？
+- 次にやりたいことは？
+- 次回への反省は？
+-->
 <div class="footnotes" role="doc-endnotes">
 <hr>
 <ol>
