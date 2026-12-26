@@ -7,7 +7,50 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>ja</language>
     <copyright>blog.kyu08.com</copyright>
-    <lastBuildDate>Tue, 30 Dec 2025 12:00:00 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/pr-369/tags/blog/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Dec 2026 21:17:22 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/pr-369/tags/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026年を振り返る</title>
+      <link>https://blog.kyu08.com/pr-369/posts/looking-back-on-2026/</link>
+      <pubDate>Sat, 26 Dec 2026 21:17:22 +0900</pubDate>
+      
+      <guid>https://blog.kyu08.com/pr-369/posts/looking-back-on-2026/</guid>
+      <description>OSS PR 機能追加 ドキュメント関連 バグ修正 CI、開発環境等の変更 翻訳 自作ツールのbrew release関連 寄付 振り返り 個人開発 fzf-make スター数 今年の変更</description>
+      <content>&lt;h2 id=&#34;oss&#34;&gt;OSS&lt;/h2&gt;
+&lt;h3 id=&#34;pr&#34;&gt;PR&lt;/h3&gt;
+&lt;h4 id=&#34;機能追加&#34;&gt;機能追加&lt;/h4&gt;
+&lt;h4 id=&#34;ドキュメント関連&#34;&gt;ドキュメント関連&lt;/h4&gt;
+&lt;h4 id=&#34;バグ修正&#34;&gt;バグ修正&lt;/h4&gt;
+&lt;h4 id=&#34;ci開発環境等の変更&#34;&gt;CI、開発環境等の変更&lt;/h4&gt;
+&lt;h4 id=&#34;翻訳&#34;&gt;翻訳&lt;/h4&gt;
+&lt;h4 id=&#34;自作ツールのbrew-release関連&#34;&gt;自作ツールのbrew release関連&lt;/h4&gt;
+&lt;h3 id=&#34;寄付&#34;&gt;寄付&lt;/h3&gt;
+&lt;h3 id=&#34;振り返り&#34;&gt;振り返り&lt;/h3&gt;
+&lt;h2 id=&#34;個人開発&#34;&gt;個人開発&lt;/h2&gt;
+&lt;h3 id=&#34;fzf-make&#34;&gt;fzf-make&lt;/h3&gt;
+&lt;h4 id=&#34;スター数&#34;&gt;スター数&lt;/h4&gt;
+&lt;h4 id=&#34;今年の変更点&#34;&gt;今年の変更点&lt;/h4&gt;
+&lt;h3 id=&#34;sunaba&#34;&gt;sunaba&lt;/h3&gt;
+&lt;h2 id=&#34;ブログ&#34;&gt;ブログ&lt;/h2&gt;
+&lt;h3 id=&#34;書いた記事&#34;&gt;書いた記事&lt;/h3&gt;
+&lt;h3 id=&#34;ブログの変更&#34;&gt;ブログの変更&lt;/h3&gt;
+&lt;h3 id=&#34;ogpの自動生成&#34;&gt;OGPの自動生成&lt;/h3&gt;
+&lt;h3 id=&#34;heading要素のデザインを変えた&#34;&gt;Heading要素のデザインを変えた&lt;/h3&gt;
+&lt;h3 id=&#34;プレビュー環境を整えた&#34;&gt;プレビュー環境を整えた&lt;/h3&gt;
+&lt;h3 id=&#34;ブログカードの表示&#34;&gt;ブログカードの表示&lt;/h3&gt;
+&lt;h2 id=&#34;読書など&#34;&gt;読書など&lt;/h2&gt;
+&lt;h2 id=&#34;勉強会&#34;&gt;勉強会&lt;/h2&gt;
+&lt;h2 id=&#34;生活&#34;&gt;生活&lt;/h2&gt;
+&lt;h3 id=&#34;ジム&#34;&gt;ジム&lt;/h3&gt;
+&lt;h3 id=&#34;睡眠&#34;&gt;睡眠&lt;/h3&gt;
+&lt;h3 id=&#34;食事&#34;&gt;食事&lt;/h3&gt;
+&lt;h3 id=&#34;舌下治療&#34;&gt;舌下治療&lt;/h3&gt;
+&lt;h3 id=&#34;サッカー&#34;&gt;サッカー&lt;/h3&gt;
+&lt;h2 id=&#34;仕事&#34;&gt;仕事&lt;/h2&gt;
+&lt;h2 id=&#34;2027年の抱負&#34;&gt;2027年の抱負&lt;/h2&gt;
+&lt;h2 id=&#34;おわりに&#34;&gt;おわりに&lt;/h2&gt;
+</content>
+    </item>
+    
     <item>
       <title>2025年を振り返る</title>
       <link>https://blog.kyu08.com/pr-369/posts/looking-back-on-2025/</link>
