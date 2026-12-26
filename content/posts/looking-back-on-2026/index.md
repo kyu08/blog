@@ -122,6 +122,19 @@ https://github.com/kyu08/fzf-make
 
 ### ブログカードの表示
 
+## 作業環境
+作業環境が[herdr](https://herdr.dev)になった。
+
+https://github.com/herdrdev/herdr
+
+herdrはコーディングエージェントを動かすことを前提に作られたターミナルマルチプレクサで、各paneのエージェントが作業中か、入力待ちか、待機中かを表示してくれる。tmuxのようなprefixキーでの操作やpaneの分割、デタッチもできる。
+
+[2月に開発環境の記事を書いた時点](https://blog.kyu08.com/posts/development-environment-2026/)では、tmuxのpaneを切ってそこでClaude Codeを動かしていた。
+
+<!-- TODO: herdrに移行した時期ときっかけを書く。 -->
+
+<!-- TODO: herdrを使ってみた感想を書く。（よかった点、tmuxから変わったこと、困ったことなど） -->
+
 ## 読書など
 - [CQRS Documents by Greg Young](https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf)
 - [解像度を上げる](https://eijipress.co.jp/products/2318)
