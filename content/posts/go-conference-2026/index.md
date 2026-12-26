@@ -16,7 +16,11 @@ color: ""
 cover: "cover.png"
 ---
 
-<!-- TODO: まえがきを書く -->
+2026/09/11(金)に中野セントラルパークで行われたGo Conference 2026に参加したのでその内容をまとめる。
+
+https://gocon.jp/2026/
+
+<!-- TODO: まえがきに参加のきっかけや目的を書く（なければこのコメントを消す） -->
 
 ## Open Source, Open World
 sanposhihoさんによるKeynote。
@@ -98,7 +102,7 @@ https://tech.mirrativ.stream/entry/2026/03/30/100000
 
 ### 感想
 - なかなか普段のWeb開発でGCがボトルネックになることがなく、GCによる負荷のチューニングに意識が向くことがないので、そういう意味でかなりDeepな発表だった。
-- メモリやGCまわりはあまり詳しくないのであまり詳しい感想を書けずだが、コンパイラやComputer Scienceを深く学ぶことがこのあたりの技術的難易度の高い課題の解決の質とスピードをに繋がると思うのでコツコツ学んでいきたい。
+- メモリやGCまわりはあまり詳しくないのであまり詳しい感想を書けずだが、コンパイラやComputer Scienceを深く学ぶことがこのあたりの技術的難易度の高い課題の解決の質とスピードに繋がると思うのでコツコツ学んでいきたい。
 
 ## 株式会社エウレカ: Podは生きているのにGoだけが落ちる：GOGCとGOMEMLIMITで追うInvisible OOM Killの謎
 
@@ -119,7 +123,7 @@ https://speakerdeck.com/tkc66buzz/pod-ha-iki-te-iru-noni-go-dakega-ochiru-gogc-t
     - カーネル側ではOOMされていたが、Kubernetes側のcontainer memory limitは超えていなかった（ようにグラフ上ではみえた）
     - なのでメモリが瞬間的にスパイクし、Linux側でOOMKillされた
 - なぜOOMを防げなかったのか
-    - `GOMEMORYLIMIT`が未設定だった。
+    - `GOMEMLIMIT`が未設定だった。
 - なぜmemory limitを超過するまでGCが走らなかったのか
     - `GOGC=500`だったのでGCラインがcontainer memory limitを超えていたから。
 
@@ -146,7 +150,7 @@ https://speakerdeck.com/ken_tunc/go-conference-2026-slide
     - ogen
     - 本番リクエストのミラーリング
         - Kotlin側と同じリクエストをGoに流し、落ちたログベースで挙動を比較した。
-    - Golde TestとSQLの構文比較
+    - Golden TestとSQLの構文比較
     - 方針
         - 「ついでの改善をやらない」
 - リプレイス後
@@ -158,7 +162,7 @@ https://speakerdeck.com/ken_tunc/go-conference-2026-slide
 - (JVMには詳しくないのであまりちゃんとはわかってないが)Goはあまり気をつけずともパフォーマンスが出やすかったり、ビルドが高速なのは重要なメリットだなと改めて思った。
 - 「ついでの改善」はついついやりたくなってしまうが、スコープは増えるので気をつけるのが大事だなと思った。
 
-<!-- TODO: かくまたは消す -->
+<!-- TODO: goccyさんのFFIの発表を載せるか消すか決める。載せる場合はメモの続きと感想を書く -->
 <!-- ## Go における FFI のこれまでとこれから -->
 <!-- <!-- goccyさんによる --> -->
 <!---->
@@ -208,10 +212,18 @@ REALITYの松田さんによる発表。
     - 1回目のリクエストが `connection lost` で早めに失敗し、リトライで新しいコネクションが使われる。
 
 ### 感想
-<!-- TODO: かく -->
+<!-- TODO: 感想を書く
+- 印象に残ったことは？
+- 自分の業務で思い当たることや、確認したくなった設定は？
+-->
 
 
 ## まとめ
-<!-- TODO: かく -->
+<!-- TODO: まとめを書く
+- 全体を通してどうだった？
+- 懇親会やスポンサーブースでの出来事は？
+- 次にやりたいことは？
+- 次回への反省は？
+-->
 
 [^1]: [働いているけど Google Summer of Code (GSoC) に応募した](https://blog.bokken.io/articles/2022-04-30/apply-google-summer-of-code.html)
