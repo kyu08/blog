@@ -724,5 +724,11 @@
     "description": "Go Conference 2026の登壇で使ったスライドです。\nhttps://gocon.jp/2026/timetable/1264230/",
     "image": "https://files.speakerdeck.com/presentations/8cd0607b9254454d962ff006a3ea654c/slide_0.jpg?40560347",
     "fetchedAt": "2026-10-15T12:07:29.039Z"
+  },
+  "https://gocon.jp/2026/": {
+    "title": "Go Conference 2026",
+    "description": "Go Conference はプログラミング言語 ”Go” ユーザーのためのカンファレンスです。",
+    "image": "https://gocon.github.io/2026/og_image_lg.jpg",
+    "fetchedAt": "2026-12-26T12:26:34.375Z"
   }
 }
