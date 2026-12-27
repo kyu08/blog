@@ -124,29 +124,27 @@ https://github.com/kyu08/fzf-make/pull/598
 今年は10本の記事を書いた。(去年は14本)
 
 - [『CQRS Documents by Greg Young』を読んだ](https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/)
-    - ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近いドキュメントを読んだ。
+    - ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近いドキュメントを読んだ。CQRSの理解が深まったのと、一部イベントの取り扱い方も書かれていて実際に仕事で参考になってよかった。
 - [『解像度を上げる』を読んだ](https://blog.kyu08.com/posts/kaizodo-wo-ageru/)
-    - 解像度を「深さ」「広さ」「構造」「時間」の4つの視点で整理する本。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても参考になった。
+    - 解像度を「深さ」「広さ」「構造」「時間」の4つの視点で整理する本。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても非常に参考になった。
 - [開発環境現状確認 2026](https://blog.kyu08.com/posts/development-environment-2026/)
     - 年始に流行っていた開発環境紹介に乗っかって、Neovimやtmuxなど普段使っているツールをまとめた。
 - [Go Conference mini in Sendai 2026に参加した](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)
-    - 2月に仙台まで行ってきた。ソロ参加だったが、セッションの合間や懇親会でたくさんの人と話せて楽しかった。
+    - 2月に仙台で参加してきた。ソロ参加だったが、セッションの合間や懇親会で熱量の高い人とたくさん話せて楽しかった。
 - [『ネットワークはなぜつながるのか』を読んだ](https://blog.kyu08.com/posts/how-networks-work/)
-    - ブラウザにURLを入力してからページが表示されるまでを順に追う本。CとGoで簡単なHTTP Clientも書いてみた。
+    - ブラウザにURLを入力してからページが表示されるまでを順に追う本。CS学習の一環として読んだ。CとGoで簡単なHTTP Clientも書いてみた。
 - [『プログラミング言語C 第2版』を読んだ](https://blog.kyu08.com/posts/k_and_r/)
-    - OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&Rを読んだ。
+    - OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&Rを読んでC言語の基礎を復習した。2027年はOSTEPを完走したい。
 - [lazygitでworktreeを削除すると何が起こるのか](https://blog.kyu08.com/posts/git-worktree-remove/)
     - lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。
 - [Lazygit v0.63.0でサイドパネルの配置が変更できるようになった](https://blog.kyu08.com/posts/lazygit-configurable-side-panels/)
-    - 新機能の紹介と、自分の設定例。
+    - Lazygitの新機能の紹介と、自分の設定例。
 - [『エンジニアのための時間管理術』を読んだ](https://blog.kyu08.com/posts/time-management-for-system-administrators/)
-    - タスクごとに完了予定時刻を決めるやり方が一番の発見だった。nvim-orgmodeでの運用方法も書いた。
+    - タスクごとに完了予定時刻を決めるやり方が一番の発見だった。書籍に書かれていた方法をnvim-orgmodeを使って自分のワークフローに落とし込んでいる例を紹介した。
 - [KubeCon + CloudNativeCon Japan 2026に参加した](https://blog.kyu08.com/posts/kubecon-2026/)
     - 開催に気付いたのが2日目の夜だったので最終日だけ参加した。翻訳のセッションに影響されて、Kubernetesのドキュメントに早速PRを送ってみた。
 
-本数は去年より減ったが、読書ログ、勉強会の参加記、ツールの話と、ジャンルは割とばらけた。
-
-<!-- TODO: Go Conference 2026の記事(PR 368)を年内に公開するなら、本数を11本に直して紹介を1行足す。 -->
+(Go Conference 2026の参加記も公開せねば...。)
 
 ### ブログの変更
 今年はブログに以下の変更を加えた。
