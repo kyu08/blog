@@ -169,15 +169,19 @@ Paseoも試したが、結局自分のカスタマイズの仕方だとherdr app
 という使い分けになった。(PaseoはpluginをiOSにも反映できたり、チャットUIがリッチだったりするのでiOSから作業するときは便利なため)
 
 ## 読書など
+読んだ:
 - [CQRS Documents by Greg Young](https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf)
 - [解像度を上げる](https://eijipress.co.jp/products/2318)
 - [ネットワークはなぜつながるのか](https://bookplus.nikkei.com/atcl/catalog/07/P83110/)
 - [プログラミング言語C 第2版](https://www.kyoritsu-pub.co.jp/book/b10011596.html)
 - [エンジニアのための時間管理術](https://www.oreilly.co.jp/books/9784873113074/)
+<!-- TODO: linuxの本をたす -->
 
-<!-- TODO: 記事にしていない読書があれば足す。特によかった本と感想も書く。 -->
+読んでいる:
+<!-- TODO: かく -->
 
-<!-- TODO: 買ってよかったものがあれば書く。見出しを足すかどうかも決める。 -->
+積んだ:
+<!-- TODO: かく -->
 
 ## 勉強会
 - Go Conference mini in Sendai 2026
