@@ -694,5 +694,11 @@
     "description": "the runtime your coding agents live on. Contribute to herdrdev/herdr development by creating an account on GitHub.",
     "image": "https://opengraph.githubassets.com/accbd7c2cb0ec87c8b2110c78fa5f227144bef2412625d34e45fffceb4162223/herdrdev/herdr",
     "fetchedAt": "2026-12-26T15:09:01.971Z"
+  },
+  "https://github.com/kyu08/fzf-make/pull/598": {
+    "title": "docs(contributing): update contribution policy by kyu08 · Pull Request #598 · kyu08/fzf-make",
+    "description": "WHAT &amp; WHY\nUpdated contribution policy as below:\n\nCurrently, we are not accepting PR contributions to this project. I (@kyu08) don&#39;t want to spend time reviewing whether a PR is malicious o...",
+    "image": "https://opengraph.githubassets.com/5fd189689439a2faad094d02e633b9689712abbfd01a76370c08f321aca14e52/kyu08/fzf-make/pull/598",
+    "fetchedAt": "2026-12-27T16:15:07.067Z"
   }
 }
