@@ -29,13 +29,11 @@ cover: "cover.png"
 | それ以外のOSSへのPR | 20件 | 43件 | 49件 | [26件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+-repo%3Aflexphere%2Ffude.nvim+-repo%3Aflexphere%2Fgaze+created%3A2026-01-01..2026-12-31) |
 | 合計[^merged-in-2026] | 20件 | 43件 | 49件 | [156件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31) |
 
-※[flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)(Neovim plugin)と[flexphere/gaze](https://github.com/flexphere/gaze)(Go製の画像viewer CLI)は、[flexphere](https://github.com/flexphere)さんをはじめとする数名の同僚と一緒に開発している。push権限をいただいて継続的に(かつ比較的自由に🙏)開発させていただいており、外部のOSSにPRを送るのとは関わり方が違うので分けて集計した。
+※[flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)(Neovim plugin)と[flexphere/gaze](https://github.com/flexphere/gaze)(Go製の画像viewer CLI)は、[flexphere](https://github.com/flexphere)さんをはじめとする数名の同僚と一緒に開発している。push権限をいただいて継続的に(かつ比較的自由に🙏)開発させていただいており、外部のOSSにPRを送るのとは関わり方が若干違うので分けて集計した。
 
-7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、5つのPRをマージしてもらうことができた。
+7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、5つのPRをマージしてもらうことができた。直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。
 
-直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。
-
-また、今年は仕事や読書に時間を使うことが多かったので例年に比べてOSS貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つだと思う。[^ai-oss])
+また、今年は仕事や読書に時間を使うことが多かったので例年に比べてOSS貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つかもしれない。[^ai-oss])
 
 内訳は以下。
 
@@ -78,20 +76,22 @@ cover: "cover.png"
 - [Homebrew/homebrew-core - fzf-make 0.67.0](https://github.com/Homebrew/homebrew-core/pull/263992)
 
 ### 寄付
-<!-- TODO: OSSへの寄付を書く。(Neovimとratatuiへの寄付を続けているか、金額や寄付先に変化はあったか) -->
+去年に引き続き、[Neovim](https://github.com/sponsors/neovim)と[ratatui](https://github.com/sponsors/ratatui)に5$/monthずつ寄付し続けている。
 
-### 振り返り
-<!-- TODO: 今年のOSS活動の感想を書く。 -->
+https://blog.kyu08.com/posts/renew-oss-sponsoring/
 
-<!-- TODO: lazygitがPRを原則受け付けなくなったこと(4月)をどう受け止めたか書く。書きかけの記事がlazygit-pr-contributions-discouragedブランチにある。 -->
+今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年もこのペースで続けていくつもり。
 
 ## 個人開発
 ### fzf-make
+引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。
+
+![fzf-make-demo.gif](fzf-make-demo.gif)
 
 https://github.com/kyu08/fzf-make
 
 #### スター数
-2026/12/26時点で312スターを獲得している。去年の記事を書いた時点(2025/12/23)では245スターだったので、1年で67増えた。
+2026/12/26時点で312スターになった。去年の記事を書いた時点(2025/12/23)では245スターだったので、1年で70くらい増えた模様。
 
 #### 今年の変更点
 | | 2025年 | 2026年 |
@@ -101,12 +101,23 @@ https://github.com/kyu08/fzf-make
 | commit | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
 | 貢献者(bot含む) | 5人 | 5人 |
 
-今年はnpmに対応した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。
+主な変更は以下。
 
-<!-- TODO: npm対応のほかに紹介したい機能追加と、今年の感想を書く。 -->
+- npmをサポート
+- Linux向けにビルド済みバイナリを配布するようにした
+- 特定のケースでMakefileのpreviewが異常に重くなる問題の修正
 
-### sunaba
-<!-- TODO: 今年のsunabaについて書く。書くことがなければ見出しごと消す。 -->
+去年よりはゆっくり目のペースで活動していた。やる気がでたらVRTとかも入れたい。
+
+また、今年の5月ごろに外部からのPR受付をやめることにした。
+
+https://github.com/kyu08/fzf-make/pull/598
+
+幸いなことにこれまでにfzf-makeに送られたPRは有用な変更ばかりだったが、AIで悪意のあるPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。
+
+そういった精査に時間と労力を割くことは本望ではないのでさみしい気持ちはありつつ、外部からのPR受付を停止した。
+
+`CONTRIBUTING.md`にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。
 
 ## ブログ
 ### 書いた記事
