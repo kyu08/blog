@@ -6,7 +6,7 @@ tags:
   - "blog"
 
 description: ""
-date: 2026-12-26T21:17:22+09:00
+date: 2026-12-27T21:17:22+09:00
 author: "kyu08"
 authorTwitter: "kyu08_"
 draft: false
@@ -17,40 +17,73 @@ color: ""
 cover: "cover.png"
 ---
 
-<!-- TODO: 導入文を書く。 -->
+年の瀬なので今年の振り返りを書く。
 
 ## OSS
 ### PR
-2026/12/26時点の数字は以下の通り。
+2026/12/26時点でマージされたPRの数は以下の通り。
 
-| | 2025年 | 2026年 |
-| --- | --- | --- |
-| 作成したPR | 55件 | [175件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Aclosed+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31+)[^1] |
-| マージされたPR | 49件 | 156件 |
+| | 2023年 | 2024年 | 2025年 | 2026年 |
+| --- | --- | --- | --- | --- |
+| [flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)と[flexphere/gaze](https://github.com/flexphere/gaze)へのPR※ | - | - | - | [130件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+user%3Aflexphere+created%3A2026-01-01..2026-12-31) |
+| それ以外のOSSへのPR | 20件 | 43件 | 49件 | [26件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+-repo%3Aflexphere%2Ffude.nvim+-repo%3Aflexphere%2Fgaze+created%3A2026-01-01..2026-12-31) |
+| 合計[^merged-in-2026] | 20件 | 43件 | 49件 | [156件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31) |
 
-<!-- TODO: 作成175件中146件、マージ156件中130件がflexphere/fude.nvimとflexphere/gaze宛て。分けて書くか決める。除くと作成29件、マージ26件。 -->
+※[flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)(Neovim plugin)と[flexphere/gaze](https://github.com/flexphere/gaze)(Go製の画像viewer CLI)は、[flexphere](https://github.com/flexphere)さんをはじめとする数名の同僚と一緒に開発している。push権限をいただいて継続的に(かつ比較的自由に🙏)開発させていただいており、外部のOSSにPRを送るのとは関わり方が違うので分けて集計した。
 
-<!-- TODO: 以下の見出しにPR一覧を載せるか決める。載せない見出しは消す。 -->
+7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、5つのPRをマージしてもらうことができた。
+
+直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。
+
+また、今年は仕事や読書に時間を使うことが多かったので例年に比べてOSS貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つだと思う。[^ai-oss])
+
+内訳は以下。
 
 #### 機能追加
+- [nabekou29/pair-lens.nvim - feat: add Protocol Buffers support](https://github.com/nabekou29/pair-lens.nvim/pull/3)
+- [YuitoSato/gocapsule - Treat `New()` functions as constructors](https://github.com/YuitoSato/gocapsule/pull/8)
+- [k1LoW/mo - feat(frontend): show active file name in header](https://github.com/k1LoW/mo/pull/224)
+- [k1LoW/mo - feat: make `<code>` element brighter in dark mode](https://github.com/k1LoW/mo/pull/182)
+- [k1LoW/mo - feat: fix the position of file menu](https://github.com/k1LoW/mo/pull/176)
+- [lugen4ro/tmux-claude-picker - feat: respect `CLAUDE_CONFIG_DIR` env var when get the claude dir](https://github.com/lugen4ro/tmux-claude-picker/pull/1)
 
 #### ドキュメント関連
+- [kubernetes/website - \[ja\] Fix broken url which shows example of `translator` field in content/ja/docs/contribute/localization.md](https://github.com/kubernetes/website/pull/56875)
+- [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.32)](https://github.com/kubernetes/website/pull/56839)
+- [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.33)](https://github.com/kubernetes/website/pull/56838)
+- [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.35)](https://github.com/kubernetes/website/pull/56836)
+- [cloudspannerecosystem/wrench - Add missing description for `instance` sub command](https://github.com/cloudspannerecosystem/wrench/pull/159)
+- [yuki-yano/tmux-fuzzy-motion - Add how to fix 127 error to README](https://github.com/yuki-yano/tmux-fuzzy-motion/pull/1)
+- [mdn/translated-content - fix: タイポを修正(`ウェhブページ` -> `ウェブページ`)](https://github.com/mdn/translated-content/pull/33424)
 
 #### バグ修正
-
-#### CI、開発環境等の変更
+- [k1LoW/mo - fix(frontend): increase z-index of `GroupDropdown` not to be concealed by active file label](https://github.com/k1LoW/mo/pull/239)
 
 #### 翻訳
+- [kubernetes/website - \[ja\] Translate content/en/docs/reference/glossary/condition.md into Japanese](https://github.com/kubernetes/website/pull/56876)
 
 #### 自作ツールのbrew release関連
+- [Homebrew/homebrew-core - fzf-make: enable autobump](https://github.com/Homebrew/homebrew-core/pull/325528)
+    - もともとはfzf-makeのCDからhomebrew-coreに直接PRを送ることで最速でbrew側にリリースが反映されるようにしていた。
+    - そのためにPATを発行する必要があったが、セキュリティリスクを少しでも減らすためにCDからPRを送るのはやめ、homebrew-core側のautobumpの仕組みに乗らせてもらうことにした。
+- [Homebrew/homebrew-core - fzf-make 0.76.0](https://github.com/Homebrew/homebrew-core/pull/320355)
+- [Homebrew/homebrew-core - fzf-make 0.75.0](https://github.com/Homebrew/homebrew-core/pull/312820)
+- [Homebrew/homebrew-core - fzf-make 0.74.0](https://github.com/Homebrew/homebrew-core/pull/312586)
+- [Homebrew/homebrew-core - fzf-make 0.73.0](https://github.com/Homebrew/homebrew-core/pull/295326)
+- [Homebrew/homebrew-core - fzf-make 0.72.0](https://github.com/Homebrew/homebrew-core/pull/295121)
+- [Homebrew/homebrew-core - fzf-make 0.70.0](https://github.com/Homebrew/homebrew-core/pull/294344)
+- [Homebrew/homebrew-core - fzf-make 0.69.0](https://github.com/Homebrew/homebrew-core/pull/283234)
+- [Homebrew/homebrew-core - fzf-make 0.68.0](https://github.com/Homebrew/homebrew-core/pull/276132)
+- [Homebrew/homebrew-core - fzf-make: update description](https://github.com/Homebrew/homebrew-core/pull/264524)
+- [Homebrew/homebrew-core - fzf-make 0.67.0](https://github.com/Homebrew/homebrew-core/pull/263992)
 
 ### 寄付
-<!-- TODO: OSSへの寄付を書く。（Neovimとratatuiへの寄付を続けているか、金額や寄付先に変化はあったか） -->
+<!-- TODO: OSSへの寄付を書く。(Neovimとratatuiへの寄付を続けているか、金額や寄付先に変化はあったか) -->
 
 ### 振り返り
 <!-- TODO: 今年のOSS活動の感想を書く。 -->
 
-<!-- TODO: lazygitがPRを原則受け付けなくなったこと（4月）をどう受け止めたか書く。書きかけの記事がlazygit-pr-contributions-discouragedブランチにある。 -->
+<!-- TODO: lazygitがPRを原則受け付けなくなったこと(4月)をどう受け止めたか書く。書きかけの記事がlazygit-pr-contributions-discouragedブランチにある。 -->
 
 ## 個人開発
 ### fzf-make
@@ -58,15 +91,15 @@ cover: "cover.png"
 https://github.com/kyu08/fzf-make
 
 #### スター数
-2026/12/26時点で312スターを獲得している。去年の記事を書いた時点（2025/12/23）では245スターだったので、1年で67増えた。
+2026/12/26時点で312スターを獲得している。去年の記事を書いた時点(2025/12/23)では245スターだったので、1年で67増えた。
 
 #### 今年の変更点
 | | 2025年 | 2026年 |
 | --- | --- | --- |
 | 筆者がマージしたPR | 74件 | [42件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+author%3Akyu08+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged+) |
-| リリース | 12バージョン | 10バージョン（v0.67.0〜v0.76.0） |
+| リリース | 12バージョン | 10バージョン(v0.67.0〜v0.76.0) |
 | commit | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
-| 貢献者（bot含む） | 5人 | 5人 |
+| 貢献者(bot含む) | 5人 | 5人 |
 
 今年はnpmに対応した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。
 
@@ -77,7 +110,7 @@ https://github.com/kyu08/fzf-make
 
 ## ブログ
 ### 書いた記事
-今年は10本の記事を書いた。（去年は14本）
+今年は10本の記事を書いた。(去年は14本)
 
 - [『CQRS Documents by Greg Young』を読んだ](https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/)
     - ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近いドキュメントを読んだ。
@@ -90,7 +123,7 @@ https://github.com/kyu08/fzf-make
 - [『ネットワークはなぜつながるのか』を読んだ](https://blog.kyu08.com/posts/how-networks-work/)
     - ブラウザにURLを入力してからページが表示されるまでを順に追う本。CとGoで簡単なHTTP Clientも書いてみた。
 - [『プログラミング言語C 第2版』を読んだ](https://blog.kyu08.com/posts/k_and_r/)
-    - OSTEP（Operating Systems: Three Easy Pieces）に取り組む準備として、いわゆるK&Rを読んだ。
+    - OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&Rを読んだ。
 - [lazygitでworktreeを削除すると何が起こるのか](https://blog.kyu08.com/posts/git-worktree-remove/)
     - lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。
 - [Lazygit v0.63.0でサイドパネルの配置が変更できるようになった](https://blog.kyu08.com/posts/lazygit-configurable-side-panels/)
@@ -102,12 +135,12 @@ https://github.com/kyu08/fzf-make
 
 本数は去年より減ったが、読書ログ、勉強会の参加記、ツールの話と、ジャンルは割とばらけた。
 
-<!-- TODO: Go Conference 2026の記事（PR 368）を年内に公開するなら、本数を11本に直して紹介を1行足す。 -->
+<!-- TODO: Go Conference 2026の記事(PR 368)を年内に公開するなら、本数を11本に直して紹介を1行足す。 -->
 
 ### ブログの変更
 今年はブログに以下の変更を加えた。
 
-- [スライドの埋め込みに対応した](https://github.com/kyu08/blog/pull/307)（Google Slides、Speaker Deck、Docswell）
+- [スライドの埋め込みに対応した](https://github.com/kyu08/blog/pull/307)(Google Slides、Speaker Deck、Docswell)
 - [トップページの記事一覧を年ごとに区切った](https://github.com/kyu08/blog/pull/304)
 - [画像にキャプションを表示できるようにした](https://github.com/kyu08/blog/pull/333)
 - [タグ一覧ページを追加した](https://github.com/kyu08/blog/pull/336)
@@ -133,7 +166,7 @@ herdrはコーディングエージェントを動かすことを前提に作ら
 
 <!-- TODO: herdrに移行した時期ときっかけを書く。 -->
 
-<!-- TODO: herdrを使ってみた感想を書く。（よかった点、tmuxから変わったこと、困ったことなど） -->
+<!-- TODO: herdrを使ってみた感想を書く。(よかった点、tmuxから変わったこと、困ったことなど) -->
 
 ## 読書など
 - [CQRS Documents by Greg Young](https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf)
@@ -157,28 +190,22 @@ https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/
 
 https://blog.kyu08.com/posts/kubecon-2026/
 
-<!-- TODO: Go Conference 2026の記事（PR 368）を公開したらリンクを足す。勉強会全体の感想も書く。 -->
+<!-- TODO: Go Conference 2026の記事(PR 368)を公開したらリンクを足す。勉強会全体の感想も書く。 -->
 
 ## 生活
 ### ジム
-<!-- TODO: ジムや運動の変化を書く。（去年は8月に通い始め、4ヶ月で筋肉が4kg増えた） -->
+<!-- TODO: ジムや運動の変化を書く。(去年は8月に通い始め、4ヶ月で筋肉が4kg増えた) -->
 
 ### 睡眠
-<!-- TODO: 睡眠の変化を書く。（去年は就寝時間が0時半くらいになった） -->
+<!-- TODO: 睡眠の変化を書く。(去年は就寝時間が0時半くらいになった) -->
 
 ### 食事
 <!-- TODO: 食事の変化を書く。書くことがなければ見出しごと消す。 -->
 
-### 舌下治療
-<!-- TODO: 舌下治療と今年の花粉シーズンの様子を書く。（去年は「来年はもっと楽になることを期待」と書いた） -->
-
-### サッカー
-<!-- TODO: サッカー観戦について書く。 -->
-
 ## 仕事
-<!-- TODO: 今年の仕事で成果が出たことや印象に残っていることを書く。（去年はプロジェクトの成功とMVP受賞を書いた） -->
+<!-- TODO: 今年の仕事で成果が出たことや印象に残っていることを書く。(去年はプロジェクトの成功とMVP受賞を書いた) -->
 
-<!-- TODO: 役割、チーム、触っている技術の変化を書く。（去年はGo、Google Cloud、Spanner） -->
+<!-- TODO: 役割、チーム、触っている技術の変化を書く。(去年はGo、Google Cloud、Spanner) -->
 
 <!-- TODO: 公開しないほうがよい内容が入っていないか確認する。このリポジトリは公開なので、該当する内容はコメントにも書かない。 -->
 
@@ -194,7 +221,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 ### 事業成長により貢献する
 
-<!-- TODO: 今年の仕事で「貢献できた」と言えそうなことを書く。（公開できる範囲で。自己評価だけでもOK） -->
+<!-- TODO: 今年の仕事で「貢献できた」と言えそうなことを書く。(公開できる範囲で。自己評価だけでもOK) -->
 
 ### Goの理解を深める
 > 来年はGoの勉強会にも参加してみようと思う。
@@ -203,16 +230,16 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強者を見て、自分が目指す技術力の基準が上がった感覚もあった。
 
-<!-- TODO: 勉強会以外で、Goの理解が深まったと感じることを書く。（仕事で書いたもの、読んだ本やコードなど） -->
+<!-- TODO: 勉強会以外で、Goの理解が深まったと感じることを書く。(仕事で書いたもの、読んだ本やコードなど) -->
 
 ### Computer Scienceの理解を深める
 > Computer Scienceに関してはネットワークと並行プログラミング周りを深掘ろうと思っている。
 
-ネットワークは[『ネットワークはなぜつながるのか』](https://blog.kyu08.com/posts/how-networks-work/)を読んで、期待以上に解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。（はず）
+ネットワークは[『ネットワークはなぜつながるのか』](https://blog.kyu08.com/posts/how-networks-work/)を読んで、期待以上に解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。(はず)
 
 並行プログラミングについては、今年は記事を書いていない。
 
-<!-- TODO: 並行プログラミングに取り組んだかどうかを書く。（何をやったか、または手を付けられなかったか） -->
+<!-- TODO: 並行プログラミングに取り組んだかどうかを書く。(何をやったか、または手を付けられなかったか) -->
 
 ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。
 
@@ -245,4 +272,6 @@ https://blog.kyu08.com/posts/kubecon-2026/
 - [2023年を振り返る](/posts/looking-back-on-2023/)
 - [2020年をかんたんに振り返る](/posts/20201231-review-of-2020/)
 
-[^1]: Ownerが自分以外のPublic Repositoryを対象に、クローズ済みのPRを集計。
+[^merged-in-2026]: Ownerが自分以外のPublic Repositoryを対象に、マージ済みのPRを集計。
+[^ai-oss]: 一例ではあるが、そもそも小さいツールであればAIに書かせて自分好みにカスタマイズすることが多かったことや、何度かcommitしていたLazygitが[PRを受け付けなくなったり](https://github.com/jesseduffield/lazygit/commit/aef4feb501d12c670bb9bbed92d9ff102509cd84)したことなど。
+

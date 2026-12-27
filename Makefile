@@ -2,6 +2,11 @@
 init:
 	@git submodule update --init --recursive
 
+# hugo themeのsubmoduleが空だと、hugoはエラーにせず真っ白なページを返す。
+# git worktreeで作ったディレクトリではsubmoduleが空になるため、サーバーの起動前に無ければ取得する。
+themes/terminal/theme.toml:
+	@$(MAKE) init
+
 .PHONY: new
 new:
 	@read -p "post id: " id; \
@@ -9,11 +14,11 @@ new:
 	hugo new "posts/$${id}/index.md"
 
 .PHONY: run-watch
-run-watch:
+run-watch: themes/terminal/theme.toml
 	hugo serve -w
 
 .PHONY: run-ignore-cache
-run-ignore-cache:
+run-ignore-cache: themes/terminal/theme.toml
 	hugo serve --ignoreCache
 
 .PHONY: compress-to-webp
