@@ -154,28 +154,19 @@ https://github.com/kyu08/fzf-make/pull/598
 - [画像にキャプションを表示できるようにした](https://github.com/kyu08/blog/pull/333)
 - [タグ一覧ページを追加した](https://github.com/kyu08/blog/pull/336)
 
-<!-- TODO: 以下の4つは2025年の変更点の見出し。今年の内容に差し替えるか消す。 -->
-
-### OGPの自動生成
-
-### Heading要素のデザインを変えた
-
-### プレビュー環境を整えた
-
-### ブログカードの表示
+そろそろブログのデザイン全体を一新したい気持ちがあるので時間を見つけてどこかでやるかもしれない。
 
 ## 作業環境
-作業環境が[herdr](https://herdr.dev)になった。
+作業環境がGhostty + tmuxから[herdr app](https://herdr.dev)に変わった。
 
-https://github.com/herdrdev/herdr
+claude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作して大変満足している。やはり表現力の高いUIはいいなぁ〜の気持ちに。
 
-herdrはコーディングエージェントを動かすことを前提に作られたターミナルマルチプレクサで、各paneのエージェントが作業中か、入力待ちか、待機中かを表示してくれる。tmuxのようなprefixキーでの操作やpaneの分割、デタッチもできる。
+Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、
 
-[2月に開発環境の記事を書いた時点](https://blog.kyu08.com/posts/development-environment-2026/)では、tmuxのpaneを切ってそこでClaude Codeを動かしていた。
+- macで作業するときはherdr app
+- iOSから作業するときはPaseo
 
-<!-- TODO: herdrに移行した時期ときっかけを書く。 -->
-
-<!-- TODO: herdrを使ってみた感想を書く。(よかった点、tmuxから変わったこと、困ったことなど) -->
+という使い分けになった。(PaseoはpluginをiOSにも反映できたり、チャットUIがリッチだったりするのでiOSから作業するときは便利なため)
 
 ## 読書など
 - [CQRS Documents by Greg Young](https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf)
