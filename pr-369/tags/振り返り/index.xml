@@ -260,6 +260,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/ul&gt;
 &lt;p&gt;という使い分けになった。(PaseoはpluginをiOSにも反映できたり、チャットUIがリッチだったりするのでiOSから作業するときは便利なため)&lt;/p&gt;
 &lt;h2 id=&#34;読書など&#34;&gt;読書など&lt;/h2&gt;
+&lt;p&gt;読んだ:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf&#34; target=&#34;_blank&#34; &gt;CQRS Documents by Greg Young&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://eijipress.co.jp/products/2318&#34; target=&#34;_blank&#34; &gt;解像度を上げる&lt;/a&gt;&lt;/li&gt;
@@ -267,8 +268,11 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;li&gt;&lt;a href=&#34;https://www.kyoritsu-pub.co.jp/book/b10011596.html&#34; target=&#34;_blank&#34; &gt;プログラミング言語C 第2版&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://www.oreilly.co.jp/books/9784873113074/&#34; target=&#34;_blank&#34; &gt;エンジニアのための時間管理術&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;!-- TODO: 記事にしていない読書があれば足す。特によかった本と感想も書く。 --&gt;
-&lt;!-- TODO: 買ってよかったものがあれば書く。見出しを足すかどうかも決める。 --&gt;
+&lt;!-- TODO: linuxの本をたす --&gt;
+&lt;p&gt;読んでいる:&lt;/p&gt;
+&lt;!-- TODO: かく --&gt;
+&lt;p&gt;積んだ:&lt;/p&gt;
+&lt;!-- TODO: かく --&gt;
 &lt;h2 id=&#34;勉強会&#34;&gt;勉強会&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Go Conference mini in Sendai 2026&lt;/li&gt;
