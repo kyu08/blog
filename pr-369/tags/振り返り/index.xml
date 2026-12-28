@@ -114,7 +114,6 @@
   &lt;/a&gt;
 &lt;/div&gt;
 &lt;/p&gt;
-&lt;p&gt;今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年も同じペースで続ける予定。&lt;/p&gt;
 &lt;h2 id=&#34;個人開発&#34;&gt;個人開発&lt;/h2&gt;
 &lt;h3 id=&#34;fzf-make&#34;&gt;fzf-make&lt;/h3&gt;
 &lt;p&gt;引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。(make, npm, pnpm, yarn, just, taskに対応)&lt;/p&gt;
