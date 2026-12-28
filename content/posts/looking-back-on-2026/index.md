@@ -200,7 +200,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 ## 作業環境
 作業環境がGhostty + tmuxから[herdr app](https://herdr.dev)に変わった。(Neovimはコードビュワー & 差分レビューツールとして使っている)
 
-herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作して大変満足している。やはり表現力の高いUIはいいなぁ〜の気持ちに。
+herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作し、やはり表現力の高いUIはいいなぁ〜の気持ちになった。
 
 Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、
 
