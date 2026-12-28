@@ -184,6 +184,24 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;p&gt;幸いなことにこれまでfzf-makeに悪意のあるPRが送られてきたことはないが、AIでそうしたPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。&lt;/p&gt;
 &lt;p&gt;そういった精査に時間と労力を割くことは本望ではないので寂しい気持ちはありつつ、外部からのPR受付を停止した。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;CONTRIBUTING.md&lt;/code&gt;にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。&lt;/p&gt;
+&lt;h3 id=&#34;seatmate&#34;&gt;seatmate&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;/seatmate メール送信機能の処理の流れを教えて&lt;/code&gt;のように質問をするとこんな感じでNeovimを操作したり、画面に注釈を出したりして解説してくれるClaude Skillを作った。&lt;/p&gt;
+&lt;figure class=&#34;video&#34;&gt;
+  &lt;video controls preload=&#34;metadata&#34;   &gt;
+    &lt;source src=&#34;https://blog.kyu08.com/pr-369/pr-369/posts/looking-back-on-2026/seatmate-demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;/video&gt;
+  &lt;/figure&gt;
+
+&lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://github.com/kyu08/seatmate/&#34; data-auto-fetch=&#34;false&#34;&gt;
+  &lt;a href=&#34;https://github.com/kyu08/seatmate/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
+      &lt;img src=&#34;https://repository-images.githubusercontent.com/1449488794/fe0c4bf1-cd2c-4382-a4f8-b73f21891d4a&#34; alt=&#34;GitHub - kyu08/seatmate: An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.)&#34; loading=&#34;lazy&#34;&gt;
+    &lt;/div&gt;&lt;div class=&#34;blogcard-content&#34;&gt;
+      &lt;div class=&#34;blogcard-title&#34;&gt;GitHub - kyu08/seatmate: An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.)&lt;/div&gt;&lt;div class=&#34;blogcard-description&#34;&gt;An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.) - kyu08/seatmate&lt;/div&gt;&lt;div class=&#34;blogcard-url&#34;&gt;https://github.com/kyu08/seatmate/&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Geminiに作ってもらったアイキャッチが地味に気に入っている。&lt;/p&gt;
 &lt;h2 id=&#34;ブログ&#34;&gt;ブログ&lt;/h2&gt;
 &lt;h3 id=&#34;書いた記事&#34;&gt;書いた記事&lt;/h3&gt;
 &lt;table&gt;
