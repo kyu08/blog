@@ -190,9 +190,9 @@ https://blog.kyu08.com/posts/kubecon-2026/
 そろそろブログのデザイン全体を一新したい気持ちがあるので時間を見つけてどこかでやるかもしれない。
 
 ## 作業環境
-作業環境がGhostty + tmuxから[herdr app](https://herdr.dev)に変わった。
+作業環境がGhostty + tmuxから[herdr app](https://herdr.dev)に変わった。(Neovimはコードビュワー & 差分レビューツールとして使っている)
 
-claude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作して大変満足している。やはり表現力の高いUIはいいなぁ〜の気持ちに。
+herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作して大変満足している。やはり表現力の高いUIはいいなぁ〜の気持ちに。
 
 Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、
 
@@ -208,13 +208,18 @@ Paseoも試したが、結局自分のカスタマイズの仕方だとherdr app
 - [ネットワークはなぜつながるのか](https://bookplus.nikkei.com/atcl/catalog/07/P83110/)
 - [プログラミング言語C 第2版](https://www.kyoritsu-pub.co.jp/book/b10011596.html)
 - [エンジニアのための時間管理術](https://www.oreilly.co.jp/books/9784873113074/)
-<!-- TODO: linuxの本をたす -->
+- [［試して理解］Linuxのしくみ―実験と図解で学ぶOS、仮想マシン、コンテナの基礎知識](https://gihyo.jp/book/2022/978-4-297-13148-7)
+- [Kubernetes in Action, Second Edition](https://www.manning.com/books/kubernetes-in-action-second-edition)
 
 読んでいる:
-<!-- TODO: かく -->
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+<!-- TODO: 他にあればかく -->
 
-積んだ:
-<!-- TODO: かく -->
+積んでいる:
+- [並行プログラミング入門―Rust、C、アセンブリによる実装からのアプローチ](https://www.oreilly.co.jp/books/9784873119595/)
+- [データ指向アプリケーションデザイン 第2版](https://www.oreilly.co.jp/books/9784814401802/)
+- [The Art of Doing Science and Engineering: Learning to Learn](https://stripe.press/book/the-art-of-doing-science-and-engineering)
+<!-- TODO: 他にあればかく -->
 
 ## 勉強会
 - Go Conference mini in Sendai 2026
