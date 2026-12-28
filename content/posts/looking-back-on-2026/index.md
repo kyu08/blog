@@ -121,28 +121,61 @@ https://github.com/kyu08/fzf-make/pull/598
 
 ## ブログ
 ### 書いた記事
-今年は10本の記事を書いた。(去年は14本)
+| | 2023年 | 2024年 | 2025年 | 2026年 |
+| --- | --- | --- | --- | --- |
+| 書いた記事数 | 18 | 16 | 14 | 10 |
 
-- [『CQRS Documents by Greg Young』を読んだ](https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/)
-    - ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近いドキュメントを読んだ。CQRSの理解が深まったのと、一部イベントの取り扱い方も書かれていて実際に仕事で参考になってよかった。
-- [『解像度を上げる』を読んだ](https://blog.kyu08.com/posts/kaizodo-wo-ageru/)
-    - 解像度を「深さ」「広さ」「構造」「時間」の4つの視点で整理する本。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても非常に参考になった。
-- [開発環境現状確認 2026](https://blog.kyu08.com/posts/development-environment-2026/)
-    - 年始に流行っていた開発環境紹介に乗っかって、Neovimやtmuxなど普段使っているツールをまとめた。
-- [Go Conference mini in Sendai 2026に参加した](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)
-    - 2月に仙台で参加してきた。ソロ参加だったが、セッションの合間や懇親会で熱量の高い人とたくさん話せて楽しかった。
-- [『ネットワークはなぜつながるのか』を読んだ](https://blog.kyu08.com/posts/how-networks-work/)
-    - ブラウザにURLを入力してからページが表示されるまでを順に追う本。CS学習の一環として読んだ。CとGoで簡単なHTTP Clientも書いてみた。
-- [『プログラミング言語C 第2版』を読んだ](https://blog.kyu08.com/posts/k_and_r/)
-    - OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&Rを読んでC言語の基礎を復習した。2027年はOSTEPを完走したい。
-- [lazygitでworktreeを削除すると何が起こるのか](https://blog.kyu08.com/posts/git-worktree-remove/)
-    - lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。
-- [Lazygit v0.63.0でサイドパネルの配置が変更できるようになった](https://blog.kyu08.com/posts/lazygit-configurable-side-panels/)
-    - Lazygitの新機能の紹介と、自分の設定例。
-- [『エンジニアのための時間管理術』を読んだ](https://blog.kyu08.com/posts/time-management-for-system-administrators/)
-    - タスクごとに完了予定時刻を決めるやり方が一番の発見だった。書籍に書かれていた方法をnvim-orgmodeを使って自分のワークフローに落とし込んでいる例を紹介した。
-- [KubeCon + CloudNativeCon Japan 2026に参加した](https://blog.kyu08.com/posts/kubecon-2026/)
-    - 開催に気付いたのが2日目の夜だったので最終日だけ参加した。翻訳のセッションに影響されて、Kubernetesのドキュメントに早速PRを送ってみた。
+今年は10本の記事を書いた。例年に比べると少なめだった。
+
+https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/
+
+ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近そうなドキュメントを読んだ。
+
+CQRSの理解が深まったのと、一部ドメインイベントの取り扱い方も書かれていて実際に仕事で参考になってよかった。
+
+CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの人数や習熟度といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できると良さそうだと感じた。
+
+https://blog.kyu08.com/posts/kaizodo-wo-ageru/
+
+社のスタッフエンジニアの方に紹介いただいて読んだ。
+
+「解像度の高さ」を複数の軸で説明していたのが印象に残っている。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても非常に参考になった。
+
+https://blog.kyu08.com/posts/development-environment-2026/
+
+年始に流行っていた開発環境紹介に乗っかって、Neovimやtmuxなど普段使っているツールをまとめた。
+
+https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/
+
+2月に仙台で参加してきた。ソロ参加だったが、セッションの合間や懇親会で熱量の高い人とたくさん話せて良かった。
+
+https://blog.kyu08.com/posts/how-networks-work/
+
+ブラウザにURLを入力してからページが表示されるまでを順に追う本。CS学習の一環として読んだ。CとGoで簡単なHTTP Clientも書いてみた。
+
+https://blog.kyu08.com/posts/k_and_r/
+
+OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&Rを読んでC言語の基礎を復習した。2027年はOSTEPを完走したい。
+
+https://blog.kyu08.com/posts/git-worktree-remove/
+
+lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。
+
+https://blog.kyu08.com/posts/lazygit-configurable-side-panels/
+
+Lazygitの新機能と自分の設定例を紹介した。
+
+https://blog.kyu08.com/posts/time-management-for-system-administrators/
+
+タスクごとに完了予定時刻を決めるやり方が一番の発見だった。書籍に書かれていた方法をnvim-orgmodeを使って自分のワークフローに落とし込んでいる例を紹介した。
+
+https://blog.kyu08.com/posts/kubecon-2026/
+
+開催に気付いたのが2日目の夜だったので最終日だけ参加した。
+
+熱量の高い国際カンファレンスの雰囲気を味わえたのに加えて、新しい貢献者を歓迎するコミュニティの雰囲気も特徴的だった。
+
+日本人の貢献者二人のKubernetesドキュメント翻訳への貢献の経験を伝えるセッションに影響されて、KubernetesのドキュメントにいくつかPRを送った。
 
 (Go Conference 2026の参加記も公開せねば...。)
 
@@ -271,10 +304,14 @@ https://blog.kyu08.com/posts/kubecon-2026/
 <!-- TODO: 締めの一言を書く。 -->
 
 過去の振り返り記事はこちら。
-- [2025年を振り返る](/posts/looking-back-on-2025/)
-- [2024年を振り返る](/posts/looking-back-on-2024/)
-- [2023年を振り返る](/posts/looking-back-on-2023/)
-- [2020年をかんたんに振り返る](/posts/20201231-review-of-2020/)
+
+https://blog.kyu08.com/posts/looking-back-on-2025/
+
+https://blog.kyu08.com/posts/looking-back-on-2024/
+
+https://blog.kyu08.com/posts/looking-back-on-2023/
+
+https://blog.kyu08.com/posts/20201231-review-of-2020/
 
 [^merged-in-2026]: Ownerが自分以外のPublic Repositoryを対象に、マージ済みのPRを集計。
 [^ai-oss]: 一例ではあるが、そもそも小さいツールであればAIに書かせて自分好みにカスタマイズすることが多かったことや、何度かcommitしていたLazygitが[PRを受け付けなくなったり](https://github.com/jesseduffield/lazygit/commit/aef4feb501d12c670bb9bbed92d9ff102509cd84)したことなど。

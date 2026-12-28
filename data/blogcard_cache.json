@@ -700,5 +700,77 @@
     "description": "WHAT &amp; WHY\nUpdated contribution policy as below:\n\nCurrently, we are not accepting PR contributions to this project. I (@kyu08) don&#39;t want to spend time reviewing whether a PR is malicious o...",
     "image": "https://opengraph.githubassets.com/5fd189689439a2faad094d02e633b9689712abbfd01a76370c08f321aca14e52/kyu08/fzf-make/pull/598",
     "fetchedAt": "2026-12-27T16:15:07.067Z"
+  },
+  "https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/": {
+    "title": "『CQRS Documents by Greg Young』を読んだ",
+    "description": "CQRSに興味があったのでGreg Young氏のCQRS Documentsを読んでみた。 https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdfhttps://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf CQRSに興味を持ったきっかけ ドメイン層のメンテナ",
+    "image": "https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.539Z"
+  },
+  "https://blog.kyu08.com/posts/kaizodo-wo-ageru/": {
+    "title": "『解像度を上げる』を読んだ",
+    "description": "おすすめしていただいて気になっていた『解像度を上げる――曖昧な思考を明晰にする「深さ・広さ・構造・時間」の４視点と行動法』を読んだ。 起業家に",
+    "image": "https://blog.kyu08.com/posts/kaizodo-wo-ageru/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.576Z"
+  },
+  "https://blog.kyu08.com/posts/development-environment-2026/": {
+    "title": "開発環境現状確認 2026",
+    "description": "2026年年始に複数の方（や会社）が開発環境について書いていたので2026年時点のスナップショットも兼ねて自分も流行りに乗って書いてみる。 開",
+    "image": "https://blog.kyu08.com/posts/development-environment-2026/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.643Z"
+  },
+  "https://blog.kyu08.com/posts/how-networks-work/": {
+    "title": "『ネットワークはなぜつながるのか』を読んだ",
+    "description": "ネットワークはなぜつながるのか 第2版を読んだので感想などをまとめる。 どんな本か ブラウザにURLを入力してからサーバーから返ってきたレスポンス",
+    "image": "https://blog.kyu08.com/posts/how-networks-work/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.671Z"
+  },
+  "https://blog.kyu08.com/posts/k_and_r/": {
+    "title": "『プログラミング言語C 第2版』を読んだ",
+    "description": "Operating Systems: Three Easy Pieces(以下、OSTEP)に取り組むにあたって、C言語の知識があるとスムーズそうだったので読んだ。 プログラミング言語C - 共立出",
+    "image": "https://blog.kyu08.com/posts/k_and_r/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.558Z"
+  },
+  "https://blog.kyu08.com/posts/git-worktree-remove/": {
+    "title": "lazygitでworktreeを削除すると何が起こるのか",
+    "description": "lazygitでworktreeを削除したときにworktreeのworking directoryも一緒に削除されるのかどうかがふと気になっ",
+    "image": "https://blog.kyu08.com/posts/git-worktree-remove/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.959Z"
+  },
+  "https://blog.kyu08.com/posts/lazygit-configurable-side-panels/": {
+    "title": "Lazygit v0.63.0でサイドパネルの配置が変更できるようになった",
+    "description": "日本時間の2026/07/04にリリースされたv0.63.0から、Lazygitのサイドパネルの配置が設定可能になった。 この機能は現在の主要",
+    "image": "https://blog.kyu08.com/posts/lazygit-configurable-side-panels/cover.png",
+    "fetchedAt": "2026-12-28T11:40:48.001Z"
+  },
+  "https://blog.kyu08.com/posts/time-management-for-system-administrators/": {
+    "title": "『エンジニアのための時間管理術』を読んだ",
+    "description": "タスク管理についてもう少しいい感じにしたいなーというぼんやりとした課題感があったので、何か参考になることが書いてあるかも、と思い『エンジニア",
+    "image": "https://blog.kyu08.com/posts/time-management-for-system-administrators/cover.png",
+    "fetchedAt": "2026-12-28T11:40:48.029Z"
+  },
+  "https://blog.kyu08.com/posts/looking-back-on-2025/": {
+    "title": "2025年を振り返る",
+    "description": "年の瀬なので1年を振り返る。 OSS PR GitHubとGerritで55件のPR1を作成し49件のPRがマージされた。(GitHub2 Gerrit) 去年の数字が",
+    "image": "https://blog.kyu08.com/posts/looking-back-on-2025/cover.png",
+    "fetchedAt": "2026-12-28T11:40:47.988Z"
+  },
+  "https://blog.kyu08.com/posts/looking-back-on-2024/": {
+    "title": "2024年を振り返る",
+    "description": "年の瀬なので今年を振り返る。 OSS PRでの貢献 49件のPRを作成1し43件のPRがマージされた。(4件がclosedで2件がopenのまま) 簡単",
+    "image": "https://blog.kyu08.com/posts/looking-back-on-2024/cover.png",
+    "fetchedAt": "2026-12-28T11:40:48.019Z"
+  },
+  "https://blog.kyu08.com/posts/looking-back-on-2023/": {
+    "title": "2023年を振り返る",
+    "description": "趣味 OSS貢献 今年は初めてOSS貢献1をできた年でもあった。2023年に行った貢献を種類ごとにリポジトリごとでまとめたものが以下。2 ドキュメ",
+    "image": "https://blog.kyu08.com/posts/looking-back-on-2023/cover.png",
+    "fetchedAt": "2026-12-28T11:40:48.331Z"
+  },
+  "https://blog.kyu08.com/posts/20201231-review-of-2020/": {
+    "title": "2020年をかんたんに振り返る",
+    "description": "このブログを作った動機でもある今年の振り返りを書いていきます。 今年はいろいろ大変な一年でしたが家にいる時間が増えた分たくさんやりたいことがで",
+    "image": "https://blog.kyu08.com/posts/20201231-review-of-2020/cover.png",
+    "fetchedAt": "2026-12-28T11:40:48.278Z"
   }
 }
