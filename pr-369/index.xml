@@ -388,10 +388,6 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;p&gt;2月からプロダクトのテックリード(バックエンド)を任せていただいている。&lt;/p&gt;
 &lt;p&gt;これまでよりアプリケーションのアーキテクチャ(とビジネスとロードマップ)に向き合う時間が長く、濃い1年だった。&lt;/p&gt;
 &lt;p&gt;失敗しつつも気付きが多く、いい経験を積ませていただいた。失敗を活かして来年はもっとうまく成果を出せるようにやっていきたい。&lt;/p&gt;
-&lt;!-- TODO: 今年の仕事で成果が出たことや印象に残っていることを書く。(去年はプロジェクトの成功とMVP受賞を書いた) --&gt;
-&lt;!-- TODO: 役割、チーム、触っている技術の変化を書く。(去年はGo、Google Cloud、Spanner) --&gt;
-&lt;!-- TODO: 公開しないほうがよい内容が入っていないか確認する。このリポジトリは公開なので、該当する内容はコメントにも書かない。 --&gt;
-&lt;!-- TODO: 去年と同じく採用の案内を載せるか決める。 --&gt;
 &lt;h2 id=&#34;2026年の抱負の答え合わせ&#34;&gt;2026年の抱負の答え合わせ&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0&#34; target=&#34;_blank&#34; &gt;去年の振り返り記事&lt;/a&gt;にはこう書いていた。&lt;/p&gt;
 &lt;blockquote&gt;
@@ -400,14 +396,11 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;li&gt;GoとComputer Scienceの理解を深める&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;抱負以外にも「来年は〜したい」と書いていたものがあるので、あわせて答え合わせをしてみる。&lt;/p&gt;
-&lt;h3 id=&#34;事業成長により貢献する&#34;&gt;事業成長により貢献する&lt;/h3&gt;
-&lt;!-- TODO: 今年の仕事で「貢献できた」と言えそうなことを書く。(公開できる範囲で。自己評価だけでもOK) --&gt;
 &lt;h3 id=&#34;goの理解を深める&#34;&gt;Goの理解を深める&lt;/h3&gt;
 &lt;blockquote&gt;
 &lt;p&gt;来年はGoの勉強会にも参加してみようと思う。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;これは達成。2月に&lt;a href=&#34;https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/&#34; target=&#34;_blank&#34; &gt;Go Conference mini in Sendai 2026&lt;/a&gt;に参加し、その後Go Conference 2026にも参加した。&lt;/p&gt;
+&lt;p&gt;達成した。2月に&lt;a href=&#34;https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/&#34; target=&#34;_blank&#34; &gt;Go Conference mini in Sendai 2026&lt;/a&gt;に参加し、その後Go Conference 2026にも参加した。&lt;/p&gt;
 &lt;p&gt;仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強者を見て、自分が目指す技術力の基準が上がった感覚もあった。&lt;/p&gt;
 &lt;p&gt;が、Go自体の勉強はあまりできていない。来年はCSの勉強をしつつGoのディープ目な部分も掘っていきたい。&lt;/p&gt;
 &lt;h3 id=&#34;computer-scienceの理解を深める&#34;&gt;Computer Scienceの理解を深める&lt;/h3&gt;
