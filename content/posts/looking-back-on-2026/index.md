@@ -6,7 +6,7 @@ tags:
   - "blog"
 
 description: ""
-date: 2026-12-27T21:17:22+09:00
+date: 2026-12-28T20:17:22+09:00
 author: "kyu08"
 authorTwitter: "kyu08_"
 draft: false
@@ -80,11 +80,11 @@ cover: "cover.png"
 
 https://blog.kyu08.com/posts/renew-oss-sponsoring/
 
-今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年もこのペースで続けていく。
+今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年も同じペースで続ける予定。
 
 ## 個人開発
 ### fzf-make
-引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。
+引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。(make, npm, pnpm, yarn, just, taskに対応)
 
 ![fzf-make-demo.gif](fzf-make-demo.gif)
 
@@ -96,9 +96,9 @@ https://github.com/kyu08/fzf-make
 #### 今年の変更点
 | | 2025年 | 2026年 |
 | --- | --- | --- |
-| 筆者がマージしたPR | 74件 | [42件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+author%3Akyu08+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged+) |
+| マージされたPR | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
+| 筆者が作成したPR | 74件 | [42件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+author%3Akyu08+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged+) |
 | リリース | 12バージョン | 10バージョン(v0.67.0〜v0.76.0) |
-| commit | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
 | 貢献者(bot含む) | 5人 | 5人 |
 
 主な変更は以下。
@@ -113,9 +113,9 @@ https://github.com/kyu08/fzf-make
 
 https://github.com/kyu08/fzf-make/pull/598
 
-幸いなことにこれまでにfzf-makeに送られたPRは有用な変更ばかりだったが、AIで悪意のあるPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。
+幸いなことにこれまでfzf-makeに悪意のあるPRが送られてきたことはないが、AIでそうしたPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。
 
-そういった精査に時間と労力を割くことは本望ではないのでさみしい気持ちはありつつ、外部からのPR受付を停止した。
+そういった精査に時間と労力を割くことは本望ではないので寂しい気持ちはありつつ、外部からのPR受付を停止した。
 
 `CONTRIBUTING.md`にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。
 
