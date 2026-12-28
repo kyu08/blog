@@ -122,9 +122,9 @@ https://github.com/kyu08/fzf-make/pull/598
 
 {{<video src="seatmate-demo.mp4">}}
 
-Geminiに作ってもらったアイキャッチが地味に気に入っている。
+https://github.com/kyu08/seatmate/
 
-![seatmate-logo](seatmate-logo.webp)
+Geminiに作ってもらったアイキャッチが地味に気に入っている。
 
 ## ブログ
 ### 書いた記事
