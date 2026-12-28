@@ -408,6 +408,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;p&gt;2月からプロダクトのテックリード(バックエンド)を任せていただいている。&lt;/p&gt;
 &lt;p&gt;これまでよりもアプリケーションのアーキテクチャ(とビジネスとロードマップ)に向き合う時間が長く、濃い1年だった。&lt;/p&gt;
 &lt;p&gt;至らない点も多かったが、周りの方々に支えていただいたおかげで多くのことを学べた。この経験を来年に活かしたい。&lt;/p&gt;
+&lt;p&gt;(引き続き楽しくやっています)&lt;/p&gt;
 &lt;h2 id=&#34;2026年の抱負の振り返り&#34;&gt;2026年の抱負の振り返り&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&#34;https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0&#34; target=&#34;_blank&#34; &gt;去年の振り返り記事&lt;/a&gt;にはこう書いていた。&lt;/p&gt;
 &lt;blockquote&gt;
@@ -428,15 +429,15 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;p&gt;Computer Scienceに関してはネットワークと並行プログラミング周りを深掘ろうと思っている。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;ネットワークは&lt;a href=&#34;https://blog.kyu08.com/posts/how-networks-work/&#34; target=&#34;_blank&#34; &gt;『ネットワークはなぜつながるのか』&lt;/a&gt;を読んでこれまでよりは解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。(はず)&lt;/p&gt;
-&lt;p&gt;ネットワークの次はOSをやろうと思い、4月に&lt;a href=&#34;https://blog.kyu08.com/posts/k_and_r/&#34; target=&#34;_blank&#34; &gt;『プログラミング言語C 第2版』&lt;/a&gt;を読んで&lt;a href=&#34;https://pages.cs.wisc.edu/~remzi/OSTEP/&#34; target=&#34;_blank&#34; &gt;OSTEP&lt;/a&gt;に取り組む準備をした。&lt;/p&gt;
+&lt;p&gt;ネットワークの次はOSをやろうと思い、4月に&lt;a href=&#34;https://blog.kyu08.com/posts/k_and_r/&#34; target=&#34;_blank&#34; &gt;『プログラミング言語C 第2版』&lt;/a&gt;を読んで&lt;a href=&#34;https://pages.cs.wisc.edu/~remzi/OSTEP/&#34; target=&#34;_blank&#34; &gt;OSTEP&lt;/a&gt;に取り組む準備をした。(そのあとKubernetes in Actionを読み始めたのでOSTEPはpendしていたがようやく読み終わったので再開できた&amp;hellip;!)&lt;/p&gt;
 &lt;p&gt;並行プログラミングについては、何もできていない。先にOSの理解を深めたいのでOSTEPに取り組んでいる。(まだ50ページくらい。来年春くらいには完走できると嬉しい&amp;hellip;。)&lt;/p&gt;
 &lt;h3 id=&#34;fzf-makeのnpm対応&#34;&gt;fzf-makeのnpm対応&lt;/h3&gt;
 &lt;blockquote&gt;
 &lt;p&gt;来年こそはnpm対応を入れたい。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;これは達成した。&lt;a href=&#34;https://github.com/Lemorz56&#34; target=&#34;_blank&#34; &gt;@Lemorz56&lt;/a&gt;さんが送ってくれた&lt;a href=&#34;https://github.com/kyu08/fzf-make/pull/581&#34; target=&#34;_blank&#34; &gt;PR&lt;/a&gt;を1/22にマージし、同日の&lt;a href=&#34;https://github.com/kyu08/fzf-make/releases/tag/v0.67.0&#34; target=&#34;_blank&#34; &gt;&lt;code&gt;v0.67.0&lt;/code&gt;&lt;/a&gt;でリリースした。2024年の振り返りから言い続けていたのでやっと回収できた。ありがとうございます！🙏&lt;/p&gt;
+&lt;p&gt;これは達成した。&lt;a href=&#34;https://github.com/Lemorz56&#34; target=&#34;_blank&#34; &gt;@Lemorz56&lt;/a&gt;さんが送ってくれた&lt;a href=&#34;https://github.com/kyu08/fzf-make/pull/581&#34; target=&#34;_blank&#34; &gt;PR&lt;/a&gt;を1/22にマージし、同日の&lt;a href=&#34;https://github.com/kyu08/fzf-make/releases/tag/v0.67.0&#34; target=&#34;_blank&#34; &gt;&lt;code&gt;v0.67.0&lt;/code&gt;&lt;/a&gt;でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。&lt;/p&gt;
 &lt;h2 id=&#34;おわりに&#34;&gt;おわりに&lt;/h2&gt;
-&lt;p&gt;2027年もやっていき。&lt;/p&gt;
+&lt;p&gt;2027年もやっていきます。よろしくお願いします。&lt;/p&gt;
 &lt;p&gt;過去の振り返り記事はこちら。&lt;/p&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://blog.kyu08.com/posts/looking-back-on-2025/&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://blog.kyu08.com/posts/looking-back-on-2025/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
