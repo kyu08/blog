@@ -203,7 +203,6 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/p&gt;
 &lt;p&gt;Geminiに作ってもらったアイキャッチが地味に気に入っている。&lt;/p&gt;
 &lt;h2 id=&#34;ブログ&#34;&gt;ブログ&lt;/h2&gt;
-&lt;h3 id=&#34;書いた記事&#34;&gt;書いた記事&lt;/h3&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -225,6 +224,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;今年は10本の記事を書いた。例年に比べると少なめだった。&lt;/p&gt;
+&lt;h3 id=&#34;書いた記事&#34;&gt;書いた記事&lt;/h3&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
       &lt;img src=&#34;https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/cover.png&#34; alt=&#34;『CQRS Documents by Greg Young』を読んだ&#34; loading=&#34;lazy&#34;&gt;
@@ -235,7 +235,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/div&gt;
 &lt;/p&gt;
 &lt;p&gt;ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近そうなドキュメントを読んだ。&lt;/p&gt;
-&lt;p&gt;CQRSの理解が深まったのと、一部ドメインイベントの取り扱い方も書かれていて実際に仕事で参考になってよかった。&lt;/p&gt;
+&lt;p&gt;CQRSの理解が深まったのと、一部ドメインイベントの取り扱い方も書かれていて仕事でも参考になってよかった。&lt;/p&gt;
 &lt;p&gt;CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの人数や習熟度といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できると良さそうだと感じた。&lt;/p&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
@@ -342,7 +342,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;p&gt;そろそろブログのデザイン全体を一新したい気持ちがあるので時間を見つけてどこかでやるかもしれない。&lt;/p&gt;
 &lt;h2 id=&#34;作業環境&#34;&gt;作業環境&lt;/h2&gt;
 &lt;p&gt;作業環境がGhostty + tmuxから&lt;a href=&#34;https://herdr.dev&#34; target=&#34;_blank&#34; &gt;herdr app&lt;/a&gt;に変わった。(Neovimはコードビュワー &amp;amp; 差分レビューツールとして使っている)&lt;/p&gt;
-&lt;p&gt;herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作して大変満足している。やはり表現力の高いUIはいいなぁ〜の気持ちに。&lt;/p&gt;
+&lt;p&gt;herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作し、やはり表現力の高いUIはいいなぁ〜の気持ちになった。&lt;/p&gt;
 &lt;p&gt;Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;macで作業するときはherdr app&lt;/li&gt;
