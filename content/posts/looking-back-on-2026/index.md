@@ -256,6 +256,8 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 至らない点も多かったが、周りの方々に支えていただいたおかげで多くのことを学べた。この経験を来年に活かしたい。
 
+(引き続き楽しくやっています)
+
 ## 2026年の抱負の振り返り
 [去年の振り返り記事](https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0)にはこう書いていた。
 
@@ -276,17 +278,17 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 ネットワークは[『ネットワークはなぜつながるのか』](https://blog.kyu08.com/posts/how-networks-work/)を読んでこれまでよりは解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。(はず)
 
-ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。
+ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。(そのあとKubernetes in Actionを読み始めたのでOSTEPはpendしていたがようやく読み終わったので再開できた...!)
 
 並行プログラミングについては、何もできていない。先にOSの理解を深めたいのでOSTEPに取り組んでいる。(まだ50ページくらい。来年春くらいには完走できると嬉しい...。)
 
 ### fzf-makeのnpm対応
 > 来年こそはnpm対応を入れたい。
 
-これは達成した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと回収できた。ありがとうございます！🙏
+これは達成した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。
 
 ## おわりに
-2027年もやっていき。
+2027年もやっていきます。よろしくお願いします。
 
 過去の振り返り記事はこちら。
 
