@@ -7,11 +7,11 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>ja</language>
     <copyright>blog.kyu08.com</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 21:17:22 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/pr-369/tags/oss/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 20:17:22 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/pr-369/tags/oss/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2026年を振り返る</title>
       <link>https://blog.kyu08.com/pr-369/posts/looking-back-on-2026/</link>
-      <pubDate>Sun, 27 Dec 2026 21:17:22 +0900</pubDate>
+      <pubDate>Mon, 28 Dec 2026 20:17:22 +0900</pubDate>
       
       <guid>https://blog.kyu08.com/pr-369/posts/looking-back-on-2026/</guid>
       <description>年の瀬なので今年の振り返りを書く。 OSS PR 2026/12/26時点でマージされたPRの数は以下の通り。 2023年 2024年 2025年 2026年 f</description>
@@ -114,10 +114,10 @@
   &lt;/a&gt;
 &lt;/div&gt;
 &lt;/p&gt;
-&lt;p&gt;今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年もこのペースで続けていく。&lt;/p&gt;
+&lt;p&gt;今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年も同じペースで続ける予定。&lt;/p&gt;
 &lt;h2 id=&#34;個人開発&#34;&gt;個人開発&lt;/h2&gt;
 &lt;h3 id=&#34;fzf-make&#34;&gt;fzf-make&lt;/h3&gt;
-&lt;p&gt;引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。&lt;/p&gt;
+&lt;p&gt;引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。(make, npm, pnpm, yarn, just, taskに対応)&lt;/p&gt;
 &lt;p&gt;&lt;img src=&#34;fzf-make-demo.gif&#34; alt=&#34;fzf-make-demo.gif&#34; loading=&#34;lazy&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://github.com/kyu08/fzf-make&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://github.com/kyu08/fzf-make&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
@@ -141,7 +141,12 @@
 &lt;/thead&gt;
 &lt;tbody&gt;
 &lt;tr&gt;
-&lt;td&gt;筆者がマージしたPR&lt;/td&gt;
+&lt;td&gt;マージされたPR&lt;/td&gt;
+&lt;td&gt;102&lt;/td&gt;
+&lt;td&gt;&lt;a href=&#34;https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0&#34; target=&#34;_blank&#34; &gt;53&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;筆者が作成したPR&lt;/td&gt;
 &lt;td&gt;74件&lt;/td&gt;
 &lt;td&gt;&lt;a href=&#34;https://github.com/pulls?q=is%3Apr&amp;#43;archived%3Afalse&amp;#43;author%3Akyu08&amp;#43;is%3Apublic&amp;#43;repo%3Akyu08%2Ffzf-make&amp;#43;created%3A2026-01-01..2026-12-31&amp;#43;is%3Amerged&amp;#43;&#34; target=&#34;_blank&#34; &gt;42件&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
@@ -149,11 +154,6 @@
 &lt;td&gt;リリース&lt;/td&gt;
 &lt;td&gt;12バージョン&lt;/td&gt;
 &lt;td&gt;10バージョン(v0.67.0〜v0.76.0)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;commit&lt;/td&gt;
-&lt;td&gt;102&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0&#34; target=&#34;_blank&#34; &gt;53&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td&gt;貢献者(bot含む)&lt;/td&gt;
@@ -182,8 +182,8 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
   &lt;/a&gt;
 &lt;/div&gt;
 &lt;/p&gt;
-&lt;p&gt;幸いなことにこれまでにfzf-makeに送られたPRは有用な変更ばかりだったが、AIで悪意のあるPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。&lt;/p&gt;
-&lt;p&gt;そういった精査に時間と労力を割くことは本望ではないのでさみしい気持ちはありつつ、外部からのPR受付を停止した。&lt;/p&gt;
+&lt;p&gt;幸いなことにこれまでfzf-makeに悪意のあるPRが送られてきたことはないが、AIでそうしたPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。&lt;/p&gt;
+&lt;p&gt;そういった精査に時間と労力を割くことは本望ではないので寂しい気持ちはありつつ、外部からのPR受付を停止した。&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;CONTRIBUTING.md&lt;/code&gt;にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。&lt;/p&gt;
 &lt;h2 id=&#34;ブログ&#34;&gt;ブログ&lt;/h2&gt;
 &lt;h3 id=&#34;書いた記事&#34;&gt;書いた記事&lt;/h3&gt;
