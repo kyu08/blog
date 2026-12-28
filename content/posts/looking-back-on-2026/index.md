@@ -256,9 +256,9 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 達成した。2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
 
-仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強者を見て、自分が目指す技術力の基準が上がった感覚もあった。
+仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強いエンジニアを見て、自分が目指す技術力の基準が上がった感覚もあった。
 
-が、Go自体の勉強はあまりできていない。来年はCSの勉強をしつつGoのディープ目な部分も掘っていきたい。
+が、Go自体の勉強はあまりできていない。来年はCSの勉強をしつつGoのディープ目な部分も掘っていきたい。(goroutine周りとかpprof周りとか)
 
 ### Computer Scienceの理解を深める
 > Computer Scienceに関してはネットワークと並行プログラミング周りを深掘ろうと思っている。
@@ -274,11 +274,8 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 これは達成した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと回収できた。ありがとうございます！🙏
 
-## 2027年の抱負
-<!-- TODO: 2027年の抱負を書く。 -->
-
 ## おわりに
-<!-- TODO: 締めの一言を書く。 -->
+2027年もやっていき。
 
 過去の振り返り記事はこちら。
 
