@@ -117,6 +117,15 @@ https://github.com/kyu08/fzf-make/pull/598
 
 `CONTRIBUTING.md`にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。
 
+### seatmate
+`/seatmate メール送信機能の処理の流れを教えて`のように質問をするとこんな感じでNeovimを操作したり、画面に注釈を出したりして解説してくれるClaude Skillを作った。
+
+{{<video src="seatmate-demo.mp4">}}
+
+Geminiに作ってもらったアイキャッチが地味に気に入っている。
+
+![seatmate-logo](seatmate-logo.webp)
+
 ## ブログ
 ### 書いた記事
 | | 2023年 | 2024年 | 2025年 | 2026年 |
