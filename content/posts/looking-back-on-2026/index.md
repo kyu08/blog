@@ -218,16 +218,19 @@ Paseoも試したが、結局自分のカスタマイズの仕方だとherdr app
 - [エンジニアのための時間管理術](https://www.oreilly.co.jp/books/9784873113074/)
 - [［試して理解］Linuxのしくみ―実験と図解で学ぶOS、仮想マシン、コンテナの基礎知識](https://gihyo.jp/book/2022/978-4-297-13148-7)
 - [Kubernetes in Action, Second Edition](https://www.manning.com/books/kubernetes-in-action-second-edition)
+- [ドメイン駆動トランスフォーメーション](https://www.oreilly.co.jp/books/9784814401727/)
 
 読んでいる:
 - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
-<!-- TODO: 他にあればかく -->
+- [考える技術・書く技術 問題解決力を伸ばすピラミッド原則](https://www.diamond.co.jp/book/9784478490273.html)
+- [エンジニアのための英語](https://gihyo.jp/book/2026/978-4-297-15503-2)
 
 積んでいる:
 - [並行プログラミング入門―Rust、C、アセンブリによる実装からのアプローチ](https://www.oreilly.co.jp/books/9784873119595/)
 - [データ指向アプリケーションデザイン 第2版](https://www.oreilly.co.jp/books/9784814401802/)
 - [The Art of Doing Science and Engineering: Learning to Learn](https://stripe.press/book/the-art-of-doing-science-and-engineering)
-<!-- TODO: 他にあればかく -->
+- [イベント駆動マイクロサービス 第2版](https://www.oreilly.co.jp/books/9784814401826/)
+- [実践入門 Kubernetesカスタムコントローラーへの道 (技術の泉シリーズ（NextPublishing）)](https://nextpublishing.jp/book/11389.html)
 
 ## 勉強会
 - Go Conference mini in Sendai 2026
@@ -253,7 +256,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 至らない点も多かったが、周りの方々に支えていただいたおかげで多くのことを学べた。この経験を来年に活かしたい。
 
-## 2026年の抱負の答え合わせ
+## 2026年の抱負の振り返り
 [去年の振り返り記事](https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0)にはこう書いていた。
 
 > - 事業成長により貢献する
