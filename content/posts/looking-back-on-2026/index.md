@@ -80,8 +80,6 @@ cover: "cover.png"
 
 https://blog.kyu08.com/posts/renew-oss-sponsoring/
 
-今年1年で$120、累計ではだいたい$270くらい寄付したことになる。来年も同じペースで続ける予定。
-
 ## 個人開発
 ### fzf-make
 引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。(make, npm, pnpm, yarn, just, taskに対応)
