@@ -245,30 +245,16 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 失敗しつつも気付きが多く、いい経験を積ませていただいた。失敗を活かして来年はもっとうまく成果を出せるようにやっていきたい。
 
-<!-- TODO: 今年の仕事で成果が出たことや印象に残っていることを書く。(去年はプロジェクトの成功とMVP受賞を書いた) -->
-
-<!-- TODO: 役割、チーム、触っている技術の変化を書く。(去年はGo、Google Cloud、Spanner) -->
-
-<!-- TODO: 公開しないほうがよい内容が入っていないか確認する。このリポジトリは公開なので、該当する内容はコメントにも書かない。 -->
-
-<!-- TODO: 去年と同じく採用の案内を載せるか決める。 -->
-
 ## 2026年の抱負の答え合わせ
 [去年の振り返り記事](https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0)にはこう書いていた。
 
 > - 事業成長により貢献する
 > - GoとComputer Scienceの理解を深める
 
-抱負以外にも「来年は〜したい」と書いていたものがあるので、あわせて答え合わせをしてみる。
-
-### 事業成長により貢献する
-
-<!-- TODO: 今年の仕事で「貢献できた」と言えそうなことを書く。(公開できる範囲で。自己評価だけでもOK) -->
-
 ### Goの理解を深める
 > 来年はGoの勉強会にも参加してみようと思う。
 
-これは達成。2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
+達成した。2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
 
 仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強者を見て、自分が目指す技術力の基準が上がった感覚もあった。
 
