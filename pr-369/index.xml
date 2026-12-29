@@ -421,7 +421,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;blockquote&gt;
 &lt;p&gt;来年はGoの勉強会にも参加してみようと思う。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;達成した。2月に&lt;a href=&#34;https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/&#34; target=&#34;_blank&#34; &gt;Go Conference mini in Sendai 2026&lt;/a&gt;に参加し、その後Go Conference 2026にも参加した。&lt;/p&gt;
+&lt;p&gt;2月に&lt;a href=&#34;https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/&#34; target=&#34;_blank&#34; &gt;Go Conference mini in Sendai 2026&lt;/a&gt;に参加し、その後Go Conference 2026にも参加した。&lt;/p&gt;
 &lt;p&gt;仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強いエンジニアを見て、自分が目指す技術力の基準が上がった感覚もあった。&lt;/p&gt;
 &lt;p&gt;が、Go自体の勉強はあまりできていない。来年はCSの勉強をしつつGoのディープ目な部分も掘っていきたい。(goroutine周りとかpprof周りとか)&lt;/p&gt;
 &lt;h3 id=&#34;computer-scienceの理解を深める&#34;&gt;Computer Scienceの理解を深める&lt;/h3&gt;
@@ -435,7 +435,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;blockquote&gt;
 &lt;p&gt;来年こそはnpm対応を入れたい。&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;これは達成した。&lt;a href=&#34;https://github.com/Lemorz56&#34; target=&#34;_blank&#34; &gt;@Lemorz56&lt;/a&gt;さんが送ってくれた&lt;a href=&#34;https://github.com/kyu08/fzf-make/pull/581&#34; target=&#34;_blank&#34; &gt;PR&lt;/a&gt;を1/22にマージし、同日の&lt;a href=&#34;https://github.com/kyu08/fzf-make/releases/tag/v0.67.0&#34; target=&#34;_blank&#34; &gt;&lt;code&gt;v0.67.0&lt;/code&gt;&lt;/a&gt;でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/Lemorz56&#34; target=&#34;_blank&#34; &gt;@Lemorz56&lt;/a&gt;さんが送ってくれた&lt;a href=&#34;https://github.com/kyu08/fzf-make/pull/581&#34; target=&#34;_blank&#34; &gt;PR&lt;/a&gt;を1/22にマージし、同日の&lt;a href=&#34;https://github.com/kyu08/fzf-make/releases/tag/v0.67.0&#34; target=&#34;_blank&#34; &gt;&lt;code&gt;v0.67.0&lt;/code&gt;&lt;/a&gt;でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。&lt;/p&gt;
 &lt;h2 id=&#34;おわりに&#34;&gt;おわりに&lt;/h2&gt;
 &lt;p&gt;2027年もやっていきます。よろしくお願いします。&lt;/p&gt;
 &lt;p&gt;過去の振り返り記事はこちら。&lt;/p&gt;
