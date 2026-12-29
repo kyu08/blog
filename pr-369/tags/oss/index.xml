@@ -14,11 +14,11 @@
       <pubDate>Tue, 29 Dec 2026 20:17:22 +0900</pubDate>
       
       <guid>https://blog.kyu08.com/pr-369/posts/looking-back-on-2026/</guid>
-      <description>年の瀬なので今年の振り返りを書く。 OSS PR 2026/12/26時点でマージされたPRの数は以下の通り。 2023年 2024年 2025年 2026年 f</description>
+      <description>年の瀬なので今年の振り返りを書く。 OSS PR 2026/12/28時点でマージされたPRの数は以下の通り。 2023年 2024年 2025年 2026年 f</description>
       <content>&lt;p&gt;年の瀬なので今年の振り返りを書く。&lt;/p&gt;
 &lt;h2 id=&#34;oss&#34;&gt;OSS&lt;/h2&gt;
 &lt;h3 id=&#34;pr&#34;&gt;PR&lt;/h3&gt;
-&lt;p&gt;2026/12/26時点でマージされたPRの数は以下の通り。&lt;/p&gt;
+&lt;p&gt;2026/12/28時点でマージされたPRの数は以下の通り。&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -236,7 +236,7 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/div&gt;
 &lt;/p&gt;
 &lt;p&gt;ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近そうなドキュメントを読んだ。&lt;/p&gt;
-&lt;p&gt;CQRSの理解が深まったのと部ドメインイベントの取り扱い方も書かれていて勉強になった。(たまたま業務の役にも立った。)&lt;/p&gt;
+&lt;p&gt;CQRSの理解が深まったのと一部ドメインイベントの取り扱い方も書かれていて勉強になった。(たまたま業務の役にも立った。)&lt;/p&gt;
 &lt;p&gt;CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの規模や体制といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できるとよさそう。&lt;/p&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
