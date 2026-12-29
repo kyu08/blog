@@ -266,7 +266,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 ### Goの理解を深める
 > 来年はGoの勉強会にも参加してみようと思う。
 
-達成した。2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
+2月に[Go Conference mini in Sendai 2026](https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/)に参加し、その後Go Conference 2026にも参加した。
 
 仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強いエンジニアを見て、自分が目指す技術力の基準が上がった感覚もあった。
 
@@ -284,7 +284,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 ### fzf-makeのnpm対応
 > 来年こそはnpm対応を入れたい。
 
-これは達成した。[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。
+[@Lemorz56](https://github.com/Lemorz56)さんが送ってくれた[PR](https://github.com/kyu08/fzf-make/pull/581)を1/22にマージし、同日の[`v0.67.0`](https://github.com/kyu08/fzf-make/releases/tag/v0.67.0)でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。
 
 ## おわりに
 2027年もやっていきます。よろしくお願いします。
