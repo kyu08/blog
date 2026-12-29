@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  
+    <title>2026年を振り返る :: blog.kyu08.com</title>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="年の瀬なので今年の振り返りを書く。 OSS PR 2026/12/28時点でマージされたPRの数は以下の通り。 2023年 2024年 2025年 2026年 f" />
+<meta name="keywords" content="" />
+
+  <meta name="robots" content="noodp" />
+
+<link rel="canonical" href="https://blog.kyu08.com/posts/looking-back-on-2026/" />
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BDQ408J45J"></script>
+<script>
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-BDQ408J45J', { 'anonymize_ip': false });
+}
+</script>
+
+
+
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/buttons.min.2bc533403a27dfe0e93105a92502b42ce4587e2e4a87d9f7d349e51e16e09478.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/code.min.00125962708925857e7b66dbc58391d55be1191a3d0ce2034de8c9cd2c481c36.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/fonts.min.4881f0c525f3ce2a1864fb6e96676396cebe1e6fcef1933e8e1dde7041004fb5.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/footer.min.2e3eb191baee58dd05a9f0104ac1fab0827bca7c64dafe0b2579f934c33a1d69.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/gist.min.a751e8b0abe1ba8bc53ced52a38b19d8950fe78ca29454ea8c2595cf26aad5c0.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/header.min.b6fb4423cf82a9f9d7abc9cd010223fa3d70a6526a3f28f8e17d814c06e18f9e.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/main.min.0832e53463742bab51a209f71625f505d20a9662c72e6fc66248658a02e0f4b9.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/menu.min.48f42ef526b5c0c074cc696ab2e25a4316fdb58c4f42be6ee88c83fed3fe3c90.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/pagination.min.82f6400eae7c7c6dc3c866733c2ec0579e4089608fea69400ff85b3880aa0d3c.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/post.min.f049fef13af1dfd5ea526cc59ea5a3fc7be11a05911ca7198c5bb9225250119c.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/prism.min.9023bbc24533d09e97a51a0a42a5a7bfe4c591ae167c5551fb1d2191d11977c0.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/syntax.min.cc789ed9377260d7949ea4c18781fc58959a89287210fe4edbff44ebfc1511b6.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/terminal.min.08e270ae3e1713b186bb6da1e872f4ed403127d18ae635cf9c981c6633809797.css">
+
+  
+  <link rel="stylesheet" href="https://blog.kyu08.com/css/terms.min.b81791663c3790e738e571cdbf802312390d30e4b1d8dc9d814a5b5454d0ac11.css">
+
+
+
+
+<link rel="stylesheet" href="https://blog.kyu08.com/style.css">
+
+
+<link rel="shortcut icon" href="https://blog.kyu08.com/favicon.png">
+<link rel="apple-touch-icon" href="https://blog.kyu08.com/apple-touch-icon.png">
+
+
+<meta name="twitter:card" content="summary_large_image" />
+
+  
+    <meta name="twitter:site" content="" />
+  
+    <meta name="twitter:creator" content="kyu08_" />
+
+
+
+<meta property="og:locale" content="ja" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="2026年を振り返る">
+<meta property="og:description" content="年の瀬なので今年の振り返りを書く。 OSS PR 2026/12/28時点でマージされたPRの数は以下の通り。 2023年 2024年 2025年 2026年 f" />
+<meta property="og:url" content="https://blog.kyu08.com/posts/looking-back-on-2026/" />
+<meta property="og:site_name" content="blog.kyu08.com" />
+
+
+  
+  
+    
+  
+
+
+  <meta property="og:image" content="https://blog.kyu08.com/posts/looking-back-on-2026/cover.png">
+  <meta name="twitter:image" content="https://blog.kyu08.com/posts/looking-back-on-2026/cover.png">
+  <meta name="twitter:image:alt" content="2026年を振り返る">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+  <meta property="article:published_time" content="2026-12-29 20:17:22 &#43;0900 &#43;0900" />
+
+
+
+
+
+
+
+
+
+<link rel="author" href="http://www.hatena.ne.jp/kyu08/" />
+
+
+<script src="https://blog.kyu08.com/docswell-loader.js"></script>
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BDQ408J45J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BDQ408J45J');
+</script>
+
+
+
+
+</head>
+<body>
+
+
+<div class="container">
+
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__logo">
+      <a href="/">
+  <div class="logo">
+    blog.kyu08.com
+  </div>
+</a>
+
+    </div>
+    
+      <ul class="menu menu--mobile">
+  <li class="menu__trigger">Menu&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      
+        
+          <li><a href="/tags/diary/">_misc</a></li>
+        
+      
+        
+          <li><a href="/about">about</a></li>
+        
+      
+        
+          <li><a href="/index.xml">rss</a></li>
+        
+      
+        
+          <li><a href="/tags">tags</a></li>
+        
+      
+      
+    </ul>
+  </li>
+</ul>
+
+    
+    
+  </div>
+  
+    <nav class="navigation-menu">
+  <ul class="navigation-menu__inner menu--desktop">
+    
+      
+        
+          <li><a href="/tags/diary/" >_misc</a></li>
+        
+      
+        
+          <li><a href="/about" >about</a></li>
+        
+      
+        
+          <li><a href="/index.xml" >rss</a></li>
+        
+      
+        
+          <li><a href="/tags" >tags</a></li>
+        
+      
+      
+    
+  </ul>
+</nav>
+
+  
+</header>
+
+
+  <div class="content">
+    
+<article class="post">
+  <h1 class="post-title">
+    <a href="https://blog.kyu08.com/posts/looking-back-on-2026/">2026年を振り返る</a>
+  </h1>
+  <div class="post-meta"><time class="post-date">2026/12/29</time>
+      
+    <span class="post-reading-time">15 min read (7335 words)</span></div>
+
+  
+    <span class="post-tags">
+      
+      #<a href="https://blog.kyu08.com/tags/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/">振り返り</a>&nbsp;
+      
+      #<a href="https://blog.kyu08.com/tags/oss/">OSS</a>&nbsp;
+      
+      #<a href="https://blog.kyu08.com/tags/blog/">blog</a>&nbsp;
+      
+    </span>
+  
+  
+  <img src="/posts/looking-back-on-2026/cover.png"
+    class="post-cover"
+    alt="2026年を振り返る"
+    title="Cover Image" />
+
+
+  
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#oss">OSS</a>
+      <ul>
+        <li><a href="#pr">PR</a></li>
+        <li><a href="#寄付">寄付</a></li>
+      </ul>
+    </li>
+    <li><a href="#個人開発">個人開発</a>
+      <ul>
+        <li><a href="#fzf-make">fzf-make</a></li>
+        <li><a href="#seatmate">seatmate</a></li>
+      </ul>
+    </li>
+    <li><a href="#ブログ">ブログ</a>
+      <ul>
+        <li><a href="#書いた記事">書いた記事</a></li>
+        <li><a href="#ブログの変更">ブログの変更</a></li>
+      </ul>
+    </li>
+    <li><a href="#作業環境">作業環境</a></li>
+    <li><a href="#読書など">読書など</a></li>
+    <li><a href="#勉強会">勉強会</a></li>
+    <li><a href="#生活">生活</a>
+      <ul>
+        <li><a href="#運動">運動</a></li>
+      </ul>
+    </li>
+    <li><a href="#仕事">仕事</a></li>
+    <li><a href="#2026年の抱負の振り返り">2026年の抱負の振り返り</a>
+      <ul>
+        <li><a href="#goの理解を深める">Goの理解を深める</a></li>
+        <li><a href="#computer-scienceの理解を深める">Computer Scienceの理解を深める</a></li>
+        <li><a href="#fzf-makeのnpm対応">fzf-makeのnpm対応</a></li>
+      </ul>
+    </li>
+    <li><a href="#おわりに">おわりに</a></li>
+  </ul>
+</nav>
+  
+
+  <div class="post-content"><div>
+        <p>年の瀬なので今年の振り返りを書く。</p>
+<h2 id="oss">OSS<a href="#oss" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<h3 id="pr">PR<a href="#pr" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>2026/12/28時点でマージされたPRの数は以下の通り。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>2023年</th>
+<th>2024年</th>
+<th>2025年</th>
+<th>2026年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/flexphere/fude.nvim" target="_blank" >flexphere/fude.nvim</a>と<a href="https://github.com/flexphere/gaze" target="_blank" >flexphere/gaze</a>へのPR※</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><a href="https://github.com/pulls?q=is%3Apr&#43;archived%3Afalse&#43;is%3Amerged&#43;author%3Akyu08&#43;is%3Apublic&#43;user%3Aflexphere&#43;created%3A2026-01-01..2026-12-31" target="_blank" >130件</a></td>
+</tr>
+<tr>
+<td>それ以外のOSSへのPR</td>
+<td>20件</td>
+<td>43件</td>
+<td>49件</td>
+<td><a href="https://github.com/pulls?q=is%3Apr&#43;archived%3Afalse&#43;is%3Amerged&#43;author%3Akyu08&#43;is%3Apublic&#43;-user%3Akyu08&#43;-repo%3Aflexphere%2Ffude.nvim&#43;-repo%3Aflexphere%2Fgaze&#43;created%3A2026-01-01..2026-12-31" target="_blank" >27件</a></td>
+</tr>
+<tr>
+<td>合計<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></td>
+<td>20件</td>
+<td>43件</td>
+<td>49件</td>
+<td><a href="https://github.com/pulls?q=is%3Apr&#43;archived%3Afalse&#43;is%3Amerged&#43;author%3Akyu08&#43;is%3Apublic&#43;-user%3Akyu08&#43;created%3A2026-01-01..2026-12-31" target="_blank" >157件</a></td>
+</tr>
+</tbody>
+</table>
+<p>※<a href="https://github.com/flexphere/fude.nvim" target="_blank" >flexphere/fude.nvim</a>(Neovim plugin)と<a href="https://github.com/flexphere/gaze" target="_blank" >flexphere/gaze</a>(Go製の画像viewer CLI)は、<a href="https://github.com/flexphere" target="_blank" >flexphere</a>さんをはじめとする数名の同僚と一緒に開発している。push権限をいただいて継続的に(かつ比較的自由に🙏)開発させていただいており、外部のOSSにPRを送るのとは関わり方が若干違うので分けて集計した。</p>
+<p>7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、6つのPRをマージしてもらうことができた。直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。</p>
+<p>また、今年は仕事や読書に時間を使うことが多かったので例年に比べて外部のOSSへの貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つかもしれない。<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>)</p>
+<p>内訳は以下。</p>
+<h4 id="機能追加">機能追加<a href="#機能追加" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<ul>
+<li><a href="https://github.com/nabekou29/pair-lens.nvim/pull/3" target="_blank" >nabekou29/pair-lens.nvim - feat: add Protocol Buffers support</a></li>
+<li><a href="https://github.com/YuitoSato/gocapsule/pull/8" target="_blank" >YuitoSato/gocapsule - Treat <code>New()</code> functions as constructors</a></li>
+<li><a href="https://github.com/k1LoW/mo/pull/224" target="_blank" >k1LoW/mo - feat(frontend): show active file name in header</a></li>
+<li><a href="https://github.com/k1LoW/mo/pull/182" target="_blank" >k1LoW/mo - feat: make <code>&lt;code&gt;</code> element brighter in dark mode</a></li>
+<li><a href="https://github.com/k1LoW/mo/pull/176" target="_blank" >k1LoW/mo - feat: fix the position of file menu</a></li>
+<li><a href="https://github.com/lugen4ro/tmux-claude-picker/pull/1" target="_blank" >lugen4ro/tmux-claude-picker - feat: respect <code>CLAUDE_CONFIG_DIR</code> env var when get the claude dir</a></li>
+</ul>
+<h4 id="ドキュメント関連">ドキュメント関連<a href="#ドキュメント関連" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<ul>
+<li><a href="https://github.com/kubernetes/website/pull/56875" target="_blank" >kubernetes/website - [ja] Fix broken url which shows example of <code>translator</code> field in content/ja/docs/contribute/localization.md</a></li>
+<li><a href="https://github.com/kubernetes/website/pull/56839" target="_blank" >kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.32)</a></li>
+<li><a href="https://github.com/kubernetes/website/pull/56838" target="_blank" >kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.33)</a></li>
+<li><a href="https://github.com/kubernetes/website/pull/56837" target="_blank" >kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.34)</a></li>
+<li><a href="https://github.com/kubernetes/website/pull/56836" target="_blank" >kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.35)</a></li>
+<li><a href="https://github.com/cloudspannerecosystem/wrench/pull/159" target="_blank" >cloudspannerecosystem/wrench - Add missing description for <code>instance</code> sub command</a></li>
+<li><a href="https://github.com/yuki-yano/tmux-fuzzy-motion/pull/1" target="_blank" >yuki-yano/tmux-fuzzy-motion - Add how to fix 127 error to README</a></li>
+<li><a href="https://github.com/mdn/translated-content/pull/33424" target="_blank" >mdn/translated-content - fix: タイポを修正(<code>ウェhブページ</code> -&gt; <code>ウェブページ</code>)</a></li>
+</ul>
+<h4 id="バグ修正">バグ修正<a href="#バグ修正" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<ul>
+<li><a href="https://github.com/k1LoW/mo/pull/239" target="_blank" >k1LoW/mo - fix(frontend): increase z-index of <code>GroupDropdown</code> not to be concealed by active file label</a></li>
+</ul>
+<h4 id="翻訳">翻訳<a href="#翻訳" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<ul>
+<li><a href="https://github.com/kubernetes/website/pull/56876" target="_blank" >kubernetes/website - [ja] Translate content/en/docs/reference/glossary/condition.md into Japanese</a></li>
+</ul>
+<h4 id="自作ツールのbrew-release関連">自作ツールのbrew release関連<a href="#自作ツールのbrew-release関連" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<ul>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/325528" target="_blank" >Homebrew/homebrew-core - fzf-make: enable autobump</a>
+<ul>
+<li>もともとはfzf-makeのCDからhomebrew-coreに直接PRを送ることで最速でbrew側にリリースが反映されるようにしていた。</li>
+<li>そのためにPATを発行する必要があったが、セキュリティリスクを少しでも減らすためにCDからPRを送るのはやめ、homebrew-core側のautobumpの仕組みに乗らせてもらうことにした。</li>
+</ul>
+</li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/320355" target="_blank" >Homebrew/homebrew-core - fzf-make 0.76.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/312820" target="_blank" >Homebrew/homebrew-core - fzf-make 0.75.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/312586" target="_blank" >Homebrew/homebrew-core - fzf-make 0.74.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/295326" target="_blank" >Homebrew/homebrew-core - fzf-make 0.73.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/295121" target="_blank" >Homebrew/homebrew-core - fzf-make 0.72.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/294344" target="_blank" >Homebrew/homebrew-core - fzf-make 0.70.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/283234" target="_blank" >Homebrew/homebrew-core - fzf-make 0.69.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/276132" target="_blank" >Homebrew/homebrew-core - fzf-make 0.68.0</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/264524" target="_blank" >Homebrew/homebrew-core - fzf-make: update description</a></li>
+<li><a href="https://github.com/Homebrew/homebrew-core/pull/263992" target="_blank" >Homebrew/homebrew-core - fzf-make 0.67.0</a></li>
+</ul>
+<h3 id="寄付">寄付<a href="#寄付" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>去年に引き続き、<a href="https://github.com/sponsors/neovim" target="_blank" >Neovim</a>と<a href="https://github.com/sponsors/ratatui" target="_blank" >ratatui</a>に5$/monthずつ寄付し続けている。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/renew-oss-sponsoring/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/renew-oss-sponsoring/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/renew-oss-sponsoring/cover.png" alt="GitHub Sponsorsの寄付先にratatuiを追加した" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">GitHub Sponsorsの寄付先にratatuiを追加した</div><div class="blogcard-description">OSSへの寄付の月予算を$10にした - laiso こちらの記事で寄付するOSSプロジェクトの選び方として次のような基準が紹介されていた。 寄付するプロジ</div><div class="blogcard-url">https://blog.kyu08.com/posts/renew-oss-sponsoring/</div>
+    </div>
+  </a>
+</div>
+</p>
+<h2 id="個人開発">個人開発<a href="#個人開発" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<h3 id="fzf-make">fzf-make<a href="#fzf-make" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>引き続き、タスクランナー側で定義したコマンドをfuzzy finder形式で選択できるCLIツールを趣味でRustで開発している。(make, npm, pnpm, yarn, just, taskに対応)</p>
+<p><img src="fzf-make-demo.gif" alt="fzf-make-demo.gif" loading="lazy" /></p>
+<p><div class="blogcard" data-url="https://github.com/kyu08/fzf-make" data-auto-fetch="false">
+  <a href="https://github.com/kyu08/fzf-make" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://repository-images.githubusercontent.com/611369838/a30cf798-2e08-47a5-9443-978329275d2c" alt="GitHub - kyu08/fzf-make: A command line tool that executes commands using fuzzy finder with preview window for make, npm, pnpm, yarn, just and task." loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">GitHub - kyu08/fzf-make: A command line tool that executes commands using fuzzy finder with preview window for make, npm, pnpm, yarn, just and task.</div><div class="blogcard-description">A command line tool that executes commands using fuzzy finder with preview window for make, npm, pnpm, yarn, just and task. - kyu08/fzf-make</div><div class="blogcard-url">https://github.com/kyu08/fzf-make</div>
+    </div>
+  </a>
+</div>
+</p>
+<h4 id="スター数">スター数<a href="#スター数" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<p>2026/12/26時点で312スターになった。去年の記事を書いた時点(2025/12/23)では245スターだったので、1年で70くらい増えた模様。</p>
+<h4 id="今年の変更点">今年の変更点<a href="#今年の変更点" class="hanchor" ariaLabel="Anchor">#</a> </h4>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>2025年</th>
+<th>2026年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>マージされたPR</td>
+<td>99件</td>
+<td><a href="https://github.com/pulls?q=is%3Apr&#43;archived%3Afalse&#43;is%3Apublic&#43;repo%3Akyu08%2Ffzf-make&#43;created%3A2026-01-01..2026-12-31&#43;is%3Amerged" target="_blank" >53件</a></td>
+</tr>
+<tr>
+<td>筆者が作成したPR</td>
+<td>74件</td>
+<td><a href="https://github.com/pulls?q=is%3Apr&#43;archived%3Afalse&#43;author%3Akyu08&#43;is%3Apublic&#43;repo%3Akyu08%2Ffzf-make&#43;created%3A2026-01-01..2026-12-31&#43;is%3Amerged&#43;" target="_blank" >42件</a></td>
+</tr>
+<tr>
+<td>リリース</td>
+<td>12バージョン</td>
+<td>10バージョン(v0.67.0〜v0.76.0)</td>
+</tr>
+<tr>
+<td>貢献者(bot含む)</td>
+<td>5人</td>
+<td>5人</td>
+</tr>
+</tbody>
+</table>
+<p>主な変更は以下。</p>
+<ul>
+<li>npmをサポート</li>
+<li>Linux向けにビルド済みバイナリを配布するようにした</li>
+<li>特定のケースでMakefileのpreviewが異常に重くなる問題の修正</li>
+</ul>
+<p>去年よりはゆっくり目のペースで活動していた。やる気がでたらVRTとかも入れたい。</p>
+<p>また、今年の5月ごろに外部からのPR受付をやめることにした。</p>
+<p><div class="blogcard" data-url="https://github.com/kyu08/fzf-make/pull/598" data-auto-fetch="false">
+  <a href="https://github.com/kyu08/fzf-make/pull/598" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://opengraph.githubassets.com/5fd189689439a2faad094d02e633b9689712abbfd01a76370c08f321aca14e52/kyu08/fzf-make/pull/598" alt="docs(contributing): update contribution policy by kyu08 · Pull Request #598 · kyu08/fzf-make" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">docs(contributing): update contribution policy by kyu08 · Pull Request #598 · kyu08/fzf-make</div><div class="blogcard-description">WHAT &amp;amp; WHY
+Updated contribution policy as below:
+
+Currently, we are not accepting PR contributions to this project. I (@kyu08) don&amp;#39;t want to spend time reviewing whether a PR is malicious o...</div><div class="blogcard-url">https://github.com/kyu08/fzf-make/pull/598</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>幸いなことにこれまでfzf-makeに悪意のあるPRが送られてきたことはないが、AIでそうしたPRを作るハードルが下がったことで「このPRの変更はマージしても利用者に危害が及ばないか？」という観点でレビューする時間が増え、趣味開発の延長でやっていたプロジェクトの負担が増えてしまった。</p>
+<p>そういった精査に時間と労力を割くことは本望ではないので寂しい気持ちはありつつ、外部からのPR受付を停止した。</p>
+<p><code>CONTRIBUTING.md</code>にも書いた通り、issueやdiscussionでの機能提案や議論、バグ報告は引き続き大歓迎しています。</p>
+<h3 id="seatmate">seatmate<a href="#seatmate" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p><code>/seatmate メール送信機能の処理の流れを教えて</code>のように質問をするとこんな感じでNeovimを操作したり、画面に注釈を出したりして解説してくれるClaude Skillを作った。</p>
+<figure class="video">
+  <video controls preload="metadata"   >
+    <source src="/posts/looking-back-on-2026/seatmate-demo.mp4" type="video/mp4">
+  </video>
+  </figure>
+
+<p><div class="blogcard" data-url="https://github.com/kyu08/seatmate/" data-auto-fetch="false">
+  <a href="https://github.com/kyu08/seatmate/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://repository-images.githubusercontent.com/1449488794/fe0c4bf1-cd2c-4382-a4f8-b73f21891d4a" alt="GitHub - kyu08/seatmate: An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.)" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">GitHub - kyu08/seatmate: An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.)</div><div class="blogcard-description">An agent skill that drives your editor and walks you through code and reviews, like a seatmate. (Currently this skill supports Neovim and tmux.) - kyu08/seatmate</div><div class="blogcard-url">https://github.com/kyu08/seatmate/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>(Geminiに作ってもらったアイキャッチが地味に気に入っている。)</p>
+<h2 id="ブログ">ブログ<a href="#ブログ" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>2023年</th>
+<th>2024年</th>
+<th>2025年</th>
+<th>2026年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>書いた記事数</td>
+<td>18</td>
+<td>16</td>
+<td>14</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>今年このブログに書いた記事の数は10件だった。例年に比べると少なめだった。</p>
+<h3 id="書いた記事">書いた記事<a href="#書いた記事" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/cover.png" alt="『CQRS Documents by Greg Young』を読んだ" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">『CQRS Documents by Greg Young』を読んだ</div><div class="blogcard-description">CQRSに興味があったのでGreg Young氏のCQRS Documentsを読んでみた。 https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdfhttps://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf CQRSに興味を持ったきっかけ ドメイン層のメンテナ</div><div class="blogcard-url">https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近そうなドキュメントを読んだ。</p>
+<p>CQRSの理解が深まったのと一部ドメインイベントの取り扱い方も書かれていて勉強になった。(たまたま業務の役にも立った。)</p>
+<p>CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの規模や体制といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できるとよさそう。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/kaizodo-wo-ageru/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/kaizodo-wo-ageru/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/kaizodo-wo-ageru/cover.png" alt="『解像度を上げる』を読んだ" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">『解像度を上げる』を読んだ</div><div class="blogcard-description">おすすめしていただいて気になっていた『解像度を上げる――曖昧な思考を明晰にする「深さ・広さ・構造・時間」の４視点と行動法』を読んだ。 起業家に</div><div class="blogcard-url">https://blog.kyu08.com/posts/kaizodo-wo-ageru/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>社のスタッフエンジニアの方に紹介いただいて読んだ。</p>
+<p>「解像度の高さ」を複数の軸で説明していたのが印象に残っている。起業家向けの記述が多いが、いちソフトウェアエンジニアとしても非常に参考になった。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/development-environment-2026/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/development-environment-2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/development-environment-2026/cover.png" alt="開発環境現状確認 2026" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">開発環境現状確認 2026</div><div class="blogcard-description">2026年年始に複数の方（や会社）が開発環境について書いていたので2026年時点のスナップショットも兼ねて自分も流行りに乗って書いてみる。 開</div><div class="blogcard-url">https://blog.kyu08.com/posts/development-environment-2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>年始に流行っていた開発環境紹介に乗っかって、Neovimやtmuxなど普段使っているツールをまとめた。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/cover.png" alt="Go Conference mini in Sendai 2026に参加した" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">Go Conference mini in Sendai 2026に参加した</div><div class="blogcard-description">2026/02/21(土)に仙台で行われたGo Conference mini in Sendai 2026に参加したのでその内容をまとめる。 Go Conference mini in Sendai 20262026年2月21日（土）</div><div class="blogcard-url">https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>2月に仙台で参加してきた。ソロ参加だったが、セッションの合間や懇親会で熱量の高い人とたくさん話せて良かった。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/how-networks-work/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/how-networks-work/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/how-networks-work/cover.png" alt="『ネットワークはなぜつながるのか』を読んだ" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">『ネットワークはなぜつながるのか』を読んだ</div><div class="blogcard-description">ネットワークはなぜつながるのか 第2版を読んだので感想などをまとめる。 どんな本か ブラウザにURLを入力してからサーバーから返ってきたレスポンス</div><div class="blogcard-url">https://blog.kyu08.com/posts/how-networks-work/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>ブラウザにURLを入力してからページが表示されるまでを順に追う本。CS学習の一環として読んだ。CとGoで簡単なHTTP Clientも書いてみた。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/k_and_r/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/k_and_r/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/k_and_r/cover.png" alt="『プログラミング言語C 第2版』を読んだ" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">『プログラミング言語C 第2版』を読んだ</div><div class="blogcard-description">Operating Systems: Three Easy Pieces(以下、OSTEP)に取り組むにあたって、C言語の知識があるとスムーズそうだったので読んだ。 プログラミング言語C - 共立出</div><div class="blogcard-url">https://blog.kyu08.com/posts/k_and_r/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>OSTEP(Operating Systems: Three Easy Pieces)に取り組む準備として、いわゆるK&amp;Rを読んでC言語の基礎を復習した。2027年はOSTEPを完走したい。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/git-worktree-remove/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/git-worktree-remove/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/git-worktree-remove/cover.png" alt="lazygitでworktreeを削除すると何が起こるのか" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">lazygitでworktreeを削除すると何が起こるのか</div><div class="blogcard-description">lazygitでworktreeを削除したときにworktreeのworking directoryも一緒に削除されるのかどうかがふと気になっ</div><div class="blogcard-url">https://blog.kyu08.com/posts/git-worktree-remove/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>lazygitとgitのソースコードを読んで挙動を追った。git本体のコードは意外と読みやすかった。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/lazygit-configurable-side-panels/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/lazygit-configurable-side-panels/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/lazygit-configurable-side-panels/cover.png" alt="Lazygit v0.63.0でサイドパネルの配置が変更できるようになった" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">Lazygit v0.63.0でサイドパネルの配置が変更できるようになった</div><div class="blogcard-description">日本時間の2026/07/04にリリースされたv0.63.0から、Lazygitのサイドパネルの配置が設定可能になった。 この機能は現在の主要</div><div class="blogcard-url">https://blog.kyu08.com/posts/lazygit-configurable-side-panels/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>Lazygitの新機能と自分の設定例を紹介した。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/time-management-for-system-administrators/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/time-management-for-system-administrators/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/time-management-for-system-administrators/cover.png" alt="『エンジニアのための時間管理術』を読んだ" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">『エンジニアのための時間管理術』を読んだ</div><div class="blogcard-description">タスク管理についてもう少しいい感じにしたいなーというぼんやりとした課題感があったので、何か参考になることが書いてあるかも、と思い『エンジニア</div><div class="blogcard-url">https://blog.kyu08.com/posts/time-management-for-system-administrators/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>タスクごとに完了予定時刻を決めるやり方が一番の発見だった。書籍に書かれていた方法をnvim-orgmodeを使って自分のワークフローに落とし込んでいる例を紹介した。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/kubecon-2026/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/kubecon-2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/kubecon-2026/cover.png" alt="KubeCon &#43; CloudNativeCon Japan 2026に参加した" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">KubeCon &#43; CloudNativeCon Japan 2026に参加した</div><div class="blogcard-description">KubeCon &#43; CloudNativeCon Japan 2026に参加したので感想などを記しておく。 ちなみに、カンファレンス自体は2026/7/28-2026/7/30で開催されていたが、</div><div class="blogcard-url">https://blog.kyu08.com/posts/kubecon-2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p>開催に気付いたのが2日目の夜だったので最終日だけ参加した。</p>
+<p>熱量の高い国際カンファレンスの雰囲気を味わえたのに加えて、新しい貢献者を歓迎するコミュニティの雰囲気も特徴的だった。</p>
+<p>日本人の貢献者二人のKubernetesドキュメント翻訳への貢献の経験を伝えるセッションに影響されて、KubernetesのドキュメントにいくつかPRを送った。</p>
+<p>(Go Conference 2026の参加記も公開せねば&hellip;。)</p>
+<h3 id="ブログの変更">ブログの変更<a href="#ブログの変更" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>今年はブログに以下の変更を加えた。</p>
+<ul>
+<li><a href="https://github.com/kyu08/blog/pull/307" target="_blank" >スライドの埋め込みに対応した</a>(Google Slides、Speaker Deck、Docswell)</li>
+<li><a href="https://github.com/kyu08/blog/pull/304" target="_blank" >トップページの記事一覧を年ごとに区切った</a></li>
+<li><a href="https://github.com/kyu08/blog/pull/333" target="_blank" >画像にキャプションを表示できるようにした</a></li>
+<li><a href="https://github.com/kyu08/blog/pull/336" target="_blank" >タグ一覧ページを追加した</a></li>
+</ul>
+<p>そろそろブログのデザイン全体を一新したい気持ちがあるので時間を見つけてどこかでやるかもしれない。</p>
+<h2 id="作業環境">作業環境<a href="#作業環境" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>作業環境がGhostty + tmuxから<a href="https://herdr.dev" target="_blank" >herdr app</a>に変わった。(Neovimはコードビュワー &amp; 差分レビューツールとして使っている)</p>
+<p>herdr appのmodでClaude CodeのチャットUIやnvim-orgmodeのリッチなUIなどを自作し、やはり表現力の高いUIはいいなぁ〜の気持ちになった。</p>
+<p>Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、</p>
+<ul>
+<li>macで作業するときはherdr app</li>
+<li>iOSから作業するときはPaseo</li>
+</ul>
+<p>という使い分けになった。(PaseoはpluginをiOSにも反映できたり、チャットUIがリッチだったりするのでiOSから作業するときは便利なため)</p>
+<h2 id="読書など">読書など<a href="#読書など" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>読んだ:</p>
+<ul>
+<li><a href="https://cqrs.wordpress.com/wp-content/uploads/2010/11/cqrs_documents.pdf" target="_blank" >CQRS Documents by Greg Young</a></li>
+<li><a href="https://eijipress.co.jp/products/2318" target="_blank" >解像度を上げる</a></li>
+<li><a href="https://bookplus.nikkei.com/atcl/catalog/07/P83110/" target="_blank" >ネットワークはなぜつながるのか</a></li>
+<li><a href="https://www.kyoritsu-pub.co.jp/book/b10011596.html" target="_blank" >プログラミング言語C 第2版</a></li>
+<li><a href="https://www.oreilly.co.jp/books/9784873113074/" target="_blank" >エンジニアのための時間管理術</a></li>
+<li><a href="https://gihyo.jp/book/2022/978-4-297-13148-7" target="_blank" >［試して理解］Linuxのしくみ―実験と図解で学ぶOS、仮想マシン、コンテナの基礎知識</a></li>
+<li><a href="https://www.manning.com/books/kubernetes-in-action-second-edition" target="_blank" >Kubernetes in Action, Second Edition</a></li>
+<li><a href="https://www.oreilly.co.jp/books/9784814401727/" target="_blank" >ドメイン駆動トランスフォーメーション</a></li>
+</ul>
+<p>読んでいる:</p>
+<ul>
+<li><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" >Operating Systems: Three Easy Pieces</a></li>
+<li><a href="https://www.diamond.co.jp/book/9784478490273.html" target="_blank" >考える技術・書く技術 問題解決力を伸ばすピラミッド原則</a></li>
+<li><a href="https://gihyo.jp/book/2026/978-4-297-15503-2" target="_blank" >エンジニアのための英語</a></li>
+</ul>
+<p>積んでいる:</p>
+<ul>
+<li><a href="https://www.oreilly.co.jp/books/9784873119595/" target="_blank" >並行プログラミング入門―Rust、C、アセンブリによる実装からのアプローチ</a></li>
+<li><a href="https://www.oreilly.co.jp/books/9784814401802/" target="_blank" >データ指向アプリケーションデザイン 第2版</a></li>
+<li><a href="https://stripe.press/book/the-art-of-doing-science-and-engineering" target="_blank" >The Art of Doing Science and Engineering: Learning to Learn</a></li>
+<li><a href="https://www.oreilly.co.jp/books/9784814401826/" target="_blank" >イベント駆動マイクロサービス 第2版</a></li>
+<li><a href="https://nextpublishing.jp/book/11389.html" target="_blank" >実践入門 Kubernetesカスタムコントローラーへの道 (技術の泉シリーズ（NextPublishing）)</a></li>
+</ul>
+<h2 id="勉強会">勉強会<a href="#勉強会" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<ul>
+<li>Go Conference mini in Sendai 2026</li>
+<li>KubeCon + CloudNativeCon Japan 2026</li>
+<li>Go Conference 2026</li>
+</ul>
+<p>に参加した。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/cover.png" alt="Go Conference mini in Sendai 2026に参加した" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">Go Conference mini in Sendai 2026に参加した</div><div class="blogcard-description">2026/02/21(土)に仙台で行われたGo Conference mini in Sendai 2026に参加したのでその内容をまとめる。 Go Conference mini in Sendai 20262026年2月21日（土）</div><div class="blogcard-url">https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/kubecon-2026/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/kubecon-2026/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/kubecon-2026/cover.png" alt="KubeCon &#43; CloudNativeCon Japan 2026に参加した" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">KubeCon &#43; CloudNativeCon Japan 2026に参加した</div><div class="blogcard-description">KubeCon &#43; CloudNativeCon Japan 2026に参加したので感想などを記しておく。 ちなみに、カンファレンス自体は2026/7/28-2026/7/30で開催されていたが、</div><div class="blogcard-url">https://blog.kyu08.com/posts/kubecon-2026/</div>
+    </div>
+  </a>
+</div>
+</p>
+<h2 id="生活">生活<a href="#生活" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<h3 id="運動">運動<a href="#運動" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>2026年後半は仕事が忙しくなりあまりジムにいけなくなった代わりに軽めの自重トレと長めの散歩を習慣化できた。(だいたい12,000歩/日くらい)</p>
+<p>筋力、体力があると行動できる量が増えるのを実感したので来年も引き続き運動習慣はキープしていきたい。</p>
+<h2 id="仕事">仕事<a href="#仕事" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>2月からプロダクトのテックリード(バックエンド)を任せていただいている。</p>
+<p>これまでよりもアプリケーションのアーキテクチャ(とビジネスとロードマップ)に向き合う時間が長く、濃い1年だった。</p>
+<p>至らない点も多かったが、周りの方々に支えていただいたおかげで多くのことを学べた。この経験を来年に活かしたい。(引き続き楽しくやっています)</p>
+<h2 id="2026年の抱負の振り返り">2026年の抱負の振り返り<a href="#2026年の抱負の振り返り" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p><a href="https://blog.kyu08.com/posts/looking-back-on-2025/#2026%E5%B9%B4%E3%81%AE%E6%8A%B1%E8%B2%A0" target="_blank" >去年の振り返り記事</a>にはこう書いていた。</p>
+<blockquote>
+<ul>
+<li>事業成長により貢献する</li>
+<li>GoとComputer Scienceの理解を深める</li>
+</ul>
+</blockquote>
+<h3 id="goの理解を深める">Goの理解を深める<a href="#goの理解を深める" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<blockquote>
+<p>来年はGoの勉強会にも参加してみようと思う。</p>
+</blockquote>
+<p>2月に<a href="https://blog.kyu08.com/posts/go-con-mini-in-sendai-2026/" target="_blank" >Go Conference mini in Sendai 2026</a>に参加し、その後Go Conference 2026にも参加した。</p>
+<p>仙台では静的解析やMutation Testing、typed nilの話などを聞けた。たくさんの強いエンジニアを見て、自分が目指す技術力の基準が上がった感覚もあった。</p>
+<p>が、Go自体の勉強はあまりできていない。来年はCSの勉強をしつつGoのディープ目な部分も掘っていきたい。(goroutine周りとかpprof周りとか)</p>
+<h3 id="computer-scienceの理解を深める">Computer Scienceの理解を深める<a href="#computer-scienceの理解を深める" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<blockquote>
+<p>Computer Scienceに関してはネットワークと並行プログラミング周りを深掘ろうと思っている。</p>
+</blockquote>
+<p>ネットワークは<a href="https://blog.kyu08.com/posts/how-networks-work/" target="_blank" >『ネットワークはなぜつながるのか』</a>を読んでこれまでよりは解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。(はず)</p>
+<p>ネットワークの次はOSをやろうと思い、4月に<a href="https://blog.kyu08.com/posts/k_and_r/" target="_blank" >『プログラミング言語C 第2版』</a>を読んで<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" >OSTEP</a>に取り組む準備をした。</p>
+<p>並行プログラミングについては、何もできていない。先にOSの理解を深めたいのでOSTEPに取り組んでいる。(まだ50ページくらい。来年春くらいには完走できると嬉しい&hellip;。)</p>
+<h3 id="fzf-makeのnpm対応">fzf-makeのnpm対応<a href="#fzf-makeのnpm対応" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<blockquote>
+<p>来年こそはnpm対応を入れたい。</p>
+</blockquote>
+<p><a href="https://github.com/Lemorz56" target="_blank" >@Lemorz56</a>さんが送ってくれた<a href="https://github.com/kyu08/fzf-make/pull/581" target="_blank" >PR</a>を1/22にマージし、同日の<a href="https://github.com/kyu08/fzf-make/releases/tag/v0.67.0" target="_blank" ><code>v0.67.0</code></a>でリリースした。2024年の振り返りから言い続けていたのでやっと対応できた。</p>
+<h2 id="おわりに">おわりに<a href="#おわりに" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>2027年もやっていきます。よろしくお願いします。</p>
+<p>過去の振り返り記事はこちら。</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/looking-back-on-2025/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/looking-back-on-2025/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/looking-back-on-2025/cover.png" alt="2025年を振り返る" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">2025年を振り返る</div><div class="blogcard-description">年の瀬なので1年を振り返る。 OSS PR GitHubとGerritで55件のPR1を作成し49件のPRがマージされた。(GitHub2 Gerrit) 去年の数字が</div><div class="blogcard-url">https://blog.kyu08.com/posts/looking-back-on-2025/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/looking-back-on-2024/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/looking-back-on-2024/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/looking-back-on-2024/cover.png" alt="2024年を振り返る" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">2024年を振り返る</div><div class="blogcard-description">年の瀬なので今年を振り返る。 OSS PRでの貢献 49件のPRを作成1し43件のPRがマージされた。(4件がclosedで2件がopenのまま) 簡単</div><div class="blogcard-url">https://blog.kyu08.com/posts/looking-back-on-2024/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/looking-back-on-2023/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/looking-back-on-2023/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/looking-back-on-2023/cover.png" alt="2023年を振り返る" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">2023年を振り返る</div><div class="blogcard-description">趣味 OSS貢献 今年は初めてOSS貢献1をできた年でもあった。2023年に行った貢献を種類ごとにリポジトリごとでまとめたものが以下。2 ドキュメ</div><div class="blogcard-url">https://blog.kyu08.com/posts/looking-back-on-2023/</div>
+    </div>
+  </a>
+</div>
+</p>
+<p><div class="blogcard" data-url="https://blog.kyu08.com/posts/20201231-review-of-2020/" data-auto-fetch="false">
+  <a href="https://blog.kyu08.com/posts/20201231-review-of-2020/" target="_blank" rel="noopener noreferrer" class="blogcard-link"><div class="blogcard-thumbnail">
+      <img src="https://blog.kyu08.com/posts/20201231-review-of-2020/cover.png" alt="2020年をかんたんに振り返る" loading="lazy">
+    </div><div class="blogcard-content">
+      <div class="blogcard-title">2020年をかんたんに振り返る</div><div class="blogcard-description">このブログを作った動機でもある今年の振り返りを書いていきます。 今年はいろいろ大変な一年でしたが家にいる時間が増えた分たくさんやりたいことがで</div><div class="blogcard-url">https://blog.kyu08.com/posts/20201231-review-of-2020/</div>
+    </div>
+  </a>
+</div>
+</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Ownerが自分以外のPublic Repositoryを対象に、マージ済みのPRを集計。&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>一例ではあるが、そもそも小さいツールであればAIに書かせて自分好みにカスタマイズすることが多かったことや、何度かcommitしていたLazygitが<a href="https://github.com/jesseduffield/lazygit/commit/aef4feb501d12c670bb9bbed92d9ff102509cd84" target="_blank" >PRを受け付けなくなったり</a>したことなど。&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+      </div></div>
+
+  
+  
+
+  
+    
+<div class="pagination">
+  <div class="pagination__title">
+    <span class="pagination__title-h">Read other posts</span>
+    <hr />
+  </div>
+  <div class="pagination__buttons">
+    
+    
+      <a href="https://blog.kyu08.com/posts/kubecon-2026/" class="button inline next">
+        KubeCon &#43; CloudNativeCon Japan 2026に参加した
+      </a>
+    
+  </div>
+</div>
+
+
+  
+
+  
+    <script src="https://utteranc.es/client.js"
+        repo="kyu08/blog-comments"
+        issue-term="pathname"
+        theme="preferred-color-scheme"
+        crossorigin="anonymous"
+        async>
+</script>
+
+  
+
+  
+    <div class="table-of-contents-sidebar">
+      <h2>
+        目次
+      </h2>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#oss">OSS</a>
+      <ul>
+        <li><a href="#pr">PR</a></li>
+        <li><a href="#寄付">寄付</a></li>
+      </ul>
+    </li>
+    <li><a href="#個人開発">個人開発</a>
+      <ul>
+        <li><a href="#fzf-make">fzf-make</a></li>
+        <li><a href="#seatmate">seatmate</a></li>
+      </ul>
+    </li>
+    <li><a href="#ブログ">ブログ</a>
+      <ul>
+        <li><a href="#書いた記事">書いた記事</a></li>
+        <li><a href="#ブログの変更">ブログの変更</a></li>
+      </ul>
+    </li>
+    <li><a href="#作業環境">作業環境</a></li>
+    <li><a href="#読書など">読書など</a></li>
+    <li><a href="#勉強会">勉強会</a></li>
+    <li><a href="#生活">生活</a>
+      <ul>
+        <li><a href="#運動">運動</a></li>
+      </ul>
+    </li>
+    <li><a href="#仕事">仕事</a></li>
+    <li><a href="#2026年の抱負の振り返り">2026年の抱負の振り返り</a>
+      <ul>
+        <li><a href="#goの理解を深める">Goの理解を深める</a></li>
+        <li><a href="#computer-scienceの理解を深める">Computer Scienceの理解を深める</a></li>
+        <li><a href="#fzf-makeのnpm対応">fzf-makeのnpm対応</a></li>
+      </ul>
+    </li>
+    <li><a href="#おわりに">おわりに</a></li>
+  </ul>
+</nav>
+    </div>
+    <script src="https://blog.kyu08.com/toc.js"></script>
+  
+</article>
+
+  </div>
+
+  
+    <footer class="footer">
+  <div class="footer__inner">
+    
+      <div class="copyright copyright--user">
+        <span>blog.kyu08.com</span>
+    
+      <span>:: <a href="https://github.com/panr/hugo-theme-terminal" target="_blank">Theme</a> made by <a href="https://github.com/panr" target="_blank">panr</a></span>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script type="text/javascript" src="/bundle.min.js"></script>
+
+
+<font color="#808080">
+  <span>
+    This site uses Google Analytics for access analysis.
+    Google Analytics uses cookies to collect traffic data, but this traffic data is collected anonymously and does not personally identify you.
+    Cookies can be disabled in your browser.
+  </span>
+</font>
+
+
+<script src="https://blog.kyu08.com/blogcard.js"></script>
+
+
+  
+</div>
+
+</body>
+</html>

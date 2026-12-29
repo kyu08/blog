@@ -7,7 +7,37 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>ja</language>
     <copyright>blog.kyu08.com</copyright>
-    <lastBuildDate>Tue, 11 Aug 2026 00:05:44 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 20:17:22 +0900</lastBuildDate><atom:link href="https://blog.kyu08.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>blog</title>
+      <link>https://blog.kyu08.com/tags/blog/</link>
+      <pubDate>Tue, 29 Dec 2026 20:17:22 +0900</pubDate>
+      
+      <guid>https://blog.kyu08.com/tags/blog/</guid>
+      <description></description>
+      <content></content>
+    </item>
+    
+    <item>
+      <title>OSS</title>
+      <link>https://blog.kyu08.com/tags/oss/</link>
+      <pubDate>Tue, 29 Dec 2026 20:17:22 +0900</pubDate>
+      
+      <guid>https://blog.kyu08.com/tags/oss/</guid>
+      <description></description>
+      <content></content>
+    </item>
+    
+    <item>
+      <title>振り返り</title>
+      <link>https://blog.kyu08.com/tags/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/</link>
+      <pubDate>Tue, 29 Dec 2026 20:17:22 +0900</pubDate>
+      
+      <guid>https://blog.kyu08.com/tags/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/</guid>
+      <description></description>
+      <content></content>
+    </item>
+    
     <item>
       <title>CNCF</title>
       <link>https://blog.kyu08.com/tags/cncf/</link>
@@ -64,16 +94,6 @@
       <pubDate>Sat, 11 Jul 2026 17:32:54 +0900</pubDate>
       
       <guid>https://blog.kyu08.com/tags/lazygit/</guid>
-      <description></description>
-      <content></content>
-    </item>
-    
-    <item>
-      <title>OSS</title>
-      <link>https://blog.kyu08.com/tags/oss/</link>
-      <pubDate>Sat, 11 Jul 2026 17:32:54 +0900</pubDate>
-      
-      <guid>https://blog.kyu08.com/tags/oss/</guid>
       <description></description>
       <content></content>
     </item>
@@ -194,26 +214,6 @@
       <pubDate>Mon, 12 Jan 2026 00:27:58 +0900</pubDate>
       
       <guid>https://blog.kyu08.com/tags/%E8%A8%AD%E8%A8%88/</guid>
-      <description></description>
-      <content></content>
-    </item>
-    
-    <item>
-      <title>blog</title>
-      <link>https://blog.kyu08.com/tags/blog/</link>
-      <pubDate>Tue, 30 Dec 2025 12:00:00 +0900</pubDate>
-      
-      <guid>https://blog.kyu08.com/tags/blog/</guid>
-      <description></description>
-      <content></content>
-    </item>
-    
-    <item>
-      <title>振り返り</title>
-      <link>https://blog.kyu08.com/tags/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/</link>
-      <pubDate>Tue, 30 Dec 2025 12:00:00 +0900</pubDate>
-      
-      <guid>https://blog.kyu08.com/tags/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/</guid>
       <description></description>
       <content></content>
     </item>
