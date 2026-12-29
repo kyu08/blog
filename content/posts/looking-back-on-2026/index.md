@@ -6,7 +6,7 @@ tags:
   - "blog"
 
 description: ""
-date: 2026-12-28T20:17:22+09:00
+date: 2026-12-29T20:17:22+09:00
 author: "kyu08"
 authorTwitter: "kyu08_"
 draft: false
