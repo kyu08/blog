@@ -125,7 +125,7 @@ https://github.com/kyu08/fzf-make/pull/598
 
 https://github.com/kyu08/seatmate/
 
-Geminiに作ってもらったアイキャッチが地味に気に入っている。
+(Geminiに作ってもらったアイキャッチが地味に気に入っている。)
 
 ## ブログ
 | | 2023年 | 2024年 | 2025年 | 2026年 |
