@@ -26,14 +26,14 @@ cover: "cover.png"
 | | 2023年 | 2024年 | 2025年 | 2026年 |
 | --- | --- | --- | --- | --- |
 | [flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)と[flexphere/gaze](https://github.com/flexphere/gaze)へのPR※ | - | - | - | [130件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+user%3Aflexphere+created%3A2026-01-01..2026-12-31) |
-| それ以外のOSSへのPR | 20件 | 43件 | 49件 | [26件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+-repo%3Aflexphere%2Ffude.nvim+-repo%3Aflexphere%2Fgaze+created%3A2026-01-01..2026-12-31) |
-| 合計[^merged-in-2026] | 20件 | 43件 | 49件 | [156件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31) |
+| それ以外のOSSへのPR | 20件 | 43件 | 49件 | [27件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+-repo%3Aflexphere%2Ffude.nvim+-repo%3Aflexphere%2Fgaze+created%3A2026-01-01..2026-12-31) |
+| 合計[^merged-in-2026] | 20件 | 43件 | 49件 | [157件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Amerged+author%3Akyu08+is%3Apublic+-user%3Akyu08+created%3A2026-01-01..2026-12-31) |
 
 ※[flexphere/fude.nvim](https://github.com/flexphere/fude.nvim)(Neovim plugin)と[flexphere/gaze](https://github.com/flexphere/gaze)(Go製の画像viewer CLI)は、[flexphere](https://github.com/flexphere)さんをはじめとする数名の同僚と一緒に開発している。push権限をいただいて継続的に(かつ比較的自由に🙏)開発させていただいており、外部のOSSにPRを送るのとは関わり方が若干違うので分けて集計した。
 
-7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、5つのPRをマージしてもらうことができた。直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。
+7月にKubeConに参加し、Kubernetesへの貢献に興味を持っていくつかPRを送った結果、6つのPRをマージしてもらうことができた。直近は忙しくて全然できていないがまた時間を見つけて貢献していきたい。
 
-また、今年は仕事や読書に時間を使うことが多かったので例年に比べてOSS貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つかもしれない。[^ai-oss])
+また、今年は仕事や読書に時間を使うことが多かったので例年に比べて外部のOSSへの貢献は少なめだった。(AIによってOSSとの関わり方が変わったのも理由の一つかもしれない。[^ai-oss])
 
 内訳は以下。
 
@@ -49,6 +49,7 @@ cover: "cover.png"
 - [kubernetes/website - \[ja\] Fix broken url which shows example of `translator` field in content/ja/docs/contribute/localization.md](https://github.com/kubernetes/website/pull/56875)
 - [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.32)](https://github.com/kubernetes/website/pull/56839)
 - [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.33)](https://github.com/kubernetes/website/pull/56838)
+- [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.34)](https://github.com/kubernetes/website/pull/56837)
 - [kubernetes/website - Fix readability of deprecation warning banner of archived docs site (v1.35)](https://github.com/kubernetes/website/pull/56836)
 - [cloudspannerecosystem/wrench - Add missing description for `instance` sub command](https://github.com/cloudspannerecosystem/wrench/pull/159)
 - [yuki-yano/tmux-fuzzy-motion - Add how to fix 127 error to README](https://github.com/yuki-yano/tmux-fuzzy-motion/pull/1)
@@ -94,7 +95,7 @@ https://github.com/kyu08/fzf-make
 #### 今年の変更点
 | | 2025年 | 2026年 |
 | --- | --- | --- |
-| マージされたPR | 102 | [53](https://github.com/kyu08/fzf-make/compare/v0.66.0...v0.76.0) |
+| マージされたPR | 99件 | [53件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged) |
 | 筆者が作成したPR | 74件 | [42件](https://github.com/pulls?q=is%3Apr+archived%3Afalse+author%3Akyu08+is%3Apublic+repo%3Akyu08%2Ffzf-make+created%3A2026-01-01..2026-12-31+is%3Amerged+) |
 | リリース | 12バージョン | 10バージョン(v0.67.0〜v0.76.0) |
 | 貢献者(bot含む) | 5人 | 5人 |
@@ -141,7 +142,7 @@ https://blog.kyu08.com/posts/cqrs-documents-by-greg-young/
 
 CQRSの理解が深まったのと、一部ドメインイベントの取り扱い方も書かれていて仕事でも参考になってよかった。
 
-CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの人数や習熟度といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できると良さそうだと感じた。
+CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの規模や体制といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できると良さそうだと感じた。
 
 https://blog.kyu08.com/posts/kaizodo-wo-ageru/
 
@@ -200,7 +201,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 ## 作業環境
 作業環境がGhostty + tmuxから[herdr app](https://herdr.dev)に変わった。(Neovimはコードビュワー & 差分レビューツールとして使っている)
 
-herdr appのmodでclaude codeのchat uiやnvim-orgmodeのリッチなUIなどを自作し、やはり表現力の高いUIはいいなぁ〜の気持ちになった。
+herdr appのmodでClaude CodeのチャットUIやnvim-orgmodeのリッチなUIなどを自作し、やはり表現力の高いUIはいいなぁ〜の気持ちになった。
 
 Paseoも試したが、結局自分のカスタマイズの仕方だとherdr appの方がうまく動くことが多かったので、
 
@@ -247,7 +248,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 ### 運動
 2026年後半は仕事が忙しくなりあまりジムにいけなくなった代わりに軽めの自重トレと長めの散歩を習慣化できた。(だいたい12,000歩/日くらい)
 
-筋力、体力があると行動できる量が増えるのを痛感したので来年も引き続き運動習慣はキープしていきたい。
+筋力、体力があると行動できる量が増えるのを実感したので来年も引き続き運動習慣はキープしていきたい。
 
 ## 仕事
 2月からプロダクトのテックリード(バックエンド)を任せていただいている。
@@ -278,7 +279,7 @@ https://blog.kyu08.com/posts/kubecon-2026/
 
 ネットワークは[『ネットワークはなぜつながるのか』](https://blog.kyu08.com/posts/how-networks-work/)を読んでこれまでよりは解像度を上げられた。「ブラウザにURLを打ち込んでエンターキーを押すと何が起こるか」という質問に、暗記ではなく理解をもとに答えられるようになった。(はず)
 
-ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。(そのあとKubernetes in Actionを読み始めたのでOSTEPはpendしていたがようやく読み終わったので再開できた...!)
+ネットワークの次はOSをやろうと思い、4月に[『プログラミング言語C 第2版』](https://blog.kyu08.com/posts/k_and_r/)を読んで[OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/)に取り組む準備をした。
 
 並行プログラミングについては、何もできていない。先にOSの理解を深めたいのでOSTEPに取り組んでいる。(まだ50ページくらい。来年春くらいには完走できると嬉しい...。)
 
