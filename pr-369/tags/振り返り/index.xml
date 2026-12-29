@@ -236,8 +236,8 @@ Currently, we are not accepting PR contributions to this project. I (@kyu08) don
 &lt;/div&gt;
 &lt;/p&gt;
 &lt;p&gt;ドメイン層をシンプルに保つ方法としてCQRSに興味があったので、原典に近そうなドキュメントを読んだ。&lt;/p&gt;
-&lt;p&gt;CQRSの理解が深まったのと、一部ドメインイベントの取り扱い方も書かれていて仕事でも参考になってよかった。&lt;/p&gt;
-&lt;p&gt;CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの規模や体制といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できると良さそうだと感じた。&lt;/p&gt;
+&lt;p&gt;CQRSの理解が深まったのと部ドメインイベントの取り扱い方も書かれていて勉強になった。(たまたま業務の役にも立った。)&lt;/p&gt;
+&lt;p&gt;CQRSにしろESにしろ、結局一定のオーバーヘッドがある手法ではあるのと、チームの規模や体制といった組織の状況によっても効果が変わりそうなので、そのあたりも考慮して検討できるとよさそう。&lt;/p&gt;
 &lt;p&gt;&lt;div class=&#34;blogcard&#34; data-url=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; data-auto-fetch=&#34;false&#34;&gt;
   &lt;a href=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; class=&#34;blogcard-link&#34;&gt;&lt;div class=&#34;blogcard-thumbnail&#34;&gt;
       &lt;img src=&#34;https://blog.kyu08.com/posts/kaizodo-wo-ageru/cover.png&#34; alt=&#34;『解像度を上げる』を読んだ&#34; loading=&#34;lazy&#34;&gt;
